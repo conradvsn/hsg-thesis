@@ -1,0 +1,5687 @@
+{
+  "explainability": {
+    "confidence_based": {
+      "explanations": [
+        {
+          "text": "alexandria va. dec. 17 reijo salovaara nastola finland has developed a veneer cutter ....",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.8,
+          "important_words": [
+            [
+              "alexandria",
+              0.1
+            ],
+            [
+              "va.",
+              0.1
+            ],
+            [
+              "dec.",
+              0.1
+            ],
+            [
+              "17",
+              0.1
+            ],
+            [
+              "reijo",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "alexandria",
+              0.1
+            ],
+            [
+              "va.",
+              0.1
+            ],
+            [
+              "dec.",
+              0.1
+            ],
+            [
+              "17",
+              0.1
+            ],
+            [
+              "reijo",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "nokia will continue to invest in future development of qt for the benefit of all users both commerci...",
+          "predicted_class": "positive",
+          "prediction_probability": 0.8074333712264747,
+          "important_words": [
+            [
+              "nokia",
+              0.1
+            ],
+            [
+              "will",
+              0.1
+            ],
+            [
+              "continue",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "invest",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "nokia",
+              0.1
+            ],
+            [
+              "will",
+              0.1
+            ],
+            [
+              "continue",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "invest",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "aspocomp intends to set up a plant to manufacture printed circuit boards with an investment of rs310...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.8,
+          "important_words": [
+            [
+              "aspocomp",
+              0.1
+            ],
+            [
+              "intends",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "set",
+              0.1
+            ],
+            [
+              "up",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "aspocomp",
+              0.1
+            ],
+            [
+              "intends",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "set",
+              0.1
+            ],
+            [
+              "up",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "this combined with foreign investments creates interesting opportunities for solteq ....",
+          "predicted_class": "positive",
+          "prediction_probability": 0.7766578831796223,
+          "important_words": [
+            [
+              "this",
+              0.1
+            ],
+            [
+              "combined",
+              0.1
+            ],
+            [
+              "with",
+              0.1
+            ],
+            [
+              "foreign",
+              0.1
+            ],
+            [
+              "investments",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "this",
+              0.1
+            ],
+            [
+              "combined",
+              0.1
+            ],
+            [
+              "with",
+              0.1
+            ],
+            [
+              "foreign",
+              0.1
+            ],
+            [
+              "investments",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "of course you ll have direct access to nokia s ovi store so you ll have lots of fun downloading your...",
+          "predicted_class": "positive",
+          "prediction_probability": 0.8,
+          "important_words": [
+            [
+              "of",
+              0.1
+            ],
+            [
+              "course",
+              0.1
+            ],
+            [
+              "you",
+              0.1
+            ],
+            [
+              "ll",
+              0.1
+            ],
+            [
+              "have",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "of",
+              0.1
+            ],
+            [
+              "course",
+              0.1
+            ],
+            [
+              "you",
+              0.1
+            ],
+            [
+              "ll",
+              0.1
+            ],
+            [
+              "have",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "operating profit totalled eur 30.2 mn down from eur 43.8 mn a year earlier ....",
+          "predicted_class": "negative",
+          "prediction_probability": 0.8425287356321839,
+          "important_words": [
+            [
+              "profit",
+              0.3
+            ]
+          ],
+          "positive_words": [
+            [
+              "profit",
+              0.3
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "according to the company in addition to normal seasonal fluctuation the market situation has weakene...",
+          "predicted_class": "negative",
+          "prediction_probability": 0.8035062145158814,
+          "important_words": [
+            [
+              "according",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "the",
+              0.1
+            ],
+            [
+              "company",
+              0.1
+            ],
+            [
+              "in",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "according",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "the",
+              0.1
+            ],
+            [
+              "company",
+              0.1
+            ],
+            [
+              "in",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the facility will have a lettable area of some 19 000 sq m. the plot for the plant located in the ra...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.8,
+          "important_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "facility",
+              0.1
+            ],
+            [
+              "will",
+              0.1
+            ],
+            [
+              "have",
+              0.1
+            ],
+            [
+              "a",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "facility",
+              0.1
+            ],
+            [
+              "will",
+              0.1
+            ],
+            [
+              "have",
+              0.1
+            ],
+            [
+              "a",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "method and system for controlling a hard disk drive using a multimediacard physical interface was in...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.8,
+          "important_words": [
+            [
+              "method",
+              0.1
+            ],
+            [
+              "and",
+              0.1
+            ],
+            [
+              "system",
+              0.1
+            ],
+            [
+              "for",
+              0.1
+            ],
+            [
+              "controlling",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "method",
+              0.1
+            ],
+            [
+              "and",
+              0.1
+            ],
+            [
+              "system",
+              0.1
+            ],
+            [
+              "for",
+              0.1
+            ],
+            [
+              "controlling",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the shares shall be acquired according to the rules of nasdaq omx helsinki and otherwise according t...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.9,
+          "important_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "shares",
+              0.1
+            ],
+            [
+              "shall",
+              0.1
+            ],
+            [
+              "be",
+              0.1
+            ],
+            [
+              "acquired",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "shares",
+              0.1
+            ],
+            [
+              "shall",
+              0.1
+            ],
+            [
+              "be",
+              0.1
+            ],
+            [
+              "acquired",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the company expects its net sales in the first half of 2008 to reach the previous year s level ....",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.8,
+          "important_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "company",
+              0.1
+            ],
+            [
+              "expects",
+              0.1
+            ],
+            [
+              "its",
+              0.1
+            ],
+            [
+              "net",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "company",
+              0.1
+            ],
+            [
+              "expects",
+              0.1
+            ],
+            [
+              "its",
+              0.1
+            ],
+            [
+              "net",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the insurer anticipates its share in nordea s net profit to be significant ....",
+          "predicted_class": "positive",
+          "prediction_probability": 0.7896456256921374,
+          "important_words": [
+            [
+              "profit",
+              0.3
+            ]
+          ],
+          "positive_words": [
+            [
+              "profit",
+              0.3
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "our tools are specifically designed with the needs of both the business users and ict experts in min...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.8,
+          "important_words": [
+            [
+              "our",
+              0.1
+            ],
+            [
+              "tools",
+              0.1
+            ],
+            [
+              "are",
+              0.1
+            ],
+            [
+              "specifically",
+              0.1
+            ],
+            [
+              "designed",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "our",
+              0.1
+            ],
+            [
+              "tools",
+              0.1
+            ],
+            [
+              "are",
+              0.1
+            ],
+            [
+              "specifically",
+              0.1
+            ],
+            [
+              "designed",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "in april 2005 neste separated from its parent company finnish energy company fortum and became liste...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.9,
+          "important_words": [
+            [
+              "in",
+              0.1
+            ],
+            [
+              "april",
+              0.1
+            ],
+            [
+              "2005",
+              0.1
+            ],
+            [
+              "neste",
+              0.1
+            ],
+            [
+              "separated",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "in",
+              0.1
+            ],
+            [
+              "april",
+              0.1
+            ],
+            [
+              "2005",
+              0.1
+            ],
+            [
+              "neste",
+              0.1
+            ],
+            [
+              "separated",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "helsinki afx salcomp the mobile phone charger manufacturer said it has appointed markku hangasjarvi ...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.8,
+          "important_words": [
+            [
+              "helsinki",
+              0.1
+            ],
+            [
+              "afx",
+              0.1
+            ],
+            [
+              "salcomp",
+              0.1
+            ],
+            [
+              "the",
+              0.1
+            ],
+            [
+              "mobile",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "helsinki",
+              0.1
+            ],
+            [
+              "afx",
+              0.1
+            ],
+            [
+              "salcomp",
+              0.1
+            ],
+            [
+              "the",
+              0.1
+            ],
+            [
+              "mobile",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the notice in its entirety with other proposals from the nomination committee and the board will be ...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.8,
+          "important_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "notice",
+              0.1
+            ],
+            [
+              "in",
+              0.1
+            ],
+            [
+              "its",
+              0.1
+            ],
+            [
+              "entirety",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "notice",
+              0.1
+            ],
+            [
+              "in",
+              0.1
+            ],
+            [
+              "its",
+              0.1
+            ],
+            [
+              "entirety",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the newly created position has been established to strengthen amer sports management in strategic pl...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.8,
+          "important_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "newly",
+              0.1
+            ],
+            [
+              "created",
+              0.1
+            ],
+            [
+              "position",
+              0.1
+            ],
+            [
+              "has",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "newly",
+              0.1
+            ],
+            [
+              "created",
+              0.1
+            ],
+            [
+              "position",
+              0.1
+            ],
+            [
+              "has",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "of these shares 29 659 239 are held by the company or its group companies and the number of outstand...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.9,
+          "important_words": [
+            [
+              "of",
+              0.1
+            ],
+            [
+              "these",
+              0.1
+            ],
+            [
+              "shares",
+              0.1
+            ],
+            [
+              "29",
+              0.1
+            ],
+            [
+              "659",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "of",
+              0.1
+            ],
+            [
+              "these",
+              0.1
+            ],
+            [
+              "shares",
+              0.1
+            ],
+            [
+              "29",
+              0.1
+            ],
+            [
+              "659",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "operating profit excluding restructuring costs grew to eur 44.5 million from eur 31.7 million while ...",
+          "predicted_class": "positive",
+          "prediction_probability": 0.8470413918363444,
+          "important_words": [
+            [
+              "profit",
+              0.3
+            ],
+            [
+              "profit",
+              0.3
+            ],
+            [
+              "growth",
+              0.3
+            ]
+          ],
+          "positive_words": [
+            [
+              "profit",
+              0.3
+            ],
+            [
+              "profit",
+              0.3
+            ],
+            [
+              "growth",
+              0.3
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "a maximum of 20 employees who work in karttakeskus and are responsible for producing geographic info...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.7,
+          "important_words": [
+            [
+              "a",
+              0.1
+            ],
+            [
+              "maximum",
+              0.1
+            ],
+            [
+              "of",
+              0.1
+            ],
+            [
+              "20",
+              0.1
+            ],
+            [
+              "employees",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "a",
+              0.1
+            ],
+            [
+              "maximum",
+              0.1
+            ],
+            [
+              "of",
+              0.1
+            ],
+            [
+              "20",
+              0.1
+            ],
+            [
+              "employees",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        }
+      ],
+      "report": "============================================================\nRAPPORT D'EXPLAINABILITÉ - SENTIMENT FINANCIER\n============================================================\n\nExplications analysées: 20\nTemps de traitement moyen: 0.010s\n\nMOTS LES PLUS INFLUENTS (POSITIFS):\n----------------------------------------\n  the: 7 occurrences\n  profit: 4 occurrences\n  to: 3 occurrences\n  of: 3 occurrences\n  in: 3 occurrences\n  will: 2 occurrences\n  have: 2 occurrences\n  company: 2 occurrences\n  a: 2 occurrences\n  shares: 2 occurrences\n\nMOTS LES PLUS INFLUENTS (NÉGATIFS):\n----------------------------------------\n\n============================================================\nRapport généré: 2025-10-14 20:53:18\n============================================================",
+      "num_explanations": 20,
+      "success_rate": 1.0
+    },
+    "ai_enhanced": {
+      "explanations": [
+        {
+          "text": "alexandria va. dec. 17 reijo salovaara nastola finland has developed a veneer cutter ....",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.8,
+          "important_words": [
+            [
+              "alexandria",
+              0.1
+            ],
+            [
+              "va.",
+              0.1
+            ],
+            [
+              "dec.",
+              0.1
+            ],
+            [
+              "17",
+              0.1
+            ],
+            [
+              "reijo",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "alexandria",
+              0.1
+            ],
+            [
+              "va.",
+              0.1
+            ],
+            [
+              "dec.",
+              0.1
+            ],
+            [
+              "17",
+              0.1
+            ],
+            [
+              "reijo",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "nokia will continue to invest in future development of qt for the benefit of all users both commerci...",
+          "predicted_class": "positive",
+          "prediction_probability": 0.8785714285714286,
+          "important_words": [
+            [
+              "nokia",
+              0.1
+            ],
+            [
+              "will",
+              0.1
+            ],
+            [
+              "continue",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "invest",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "nokia",
+              0.1
+            ],
+            [
+              "will",
+              0.1
+            ],
+            [
+              "continue",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "invest",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "aspocomp intends to set up a plant to manufacture printed circuit boards with an investment of rs310...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.8,
+          "important_words": [
+            [
+              "aspocomp",
+              0.1
+            ],
+            [
+              "intends",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "set",
+              0.1
+            ],
+            [
+              "up",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "aspocomp",
+              0.1
+            ],
+            [
+              "intends",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "set",
+              0.1
+            ],
+            [
+              "up",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "this combined with foreign investments creates interesting opportunities for solteq ....",
+          "predicted_class": "positive",
+          "prediction_probability": 0.8681818181818182,
+          "important_words": [
+            [
+              "this",
+              0.1
+            ],
+            [
+              "combined",
+              0.1
+            ],
+            [
+              "with",
+              0.1
+            ],
+            [
+              "foreign",
+              0.1
+            ],
+            [
+              "investments",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "this",
+              0.1
+            ],
+            [
+              "combined",
+              0.1
+            ],
+            [
+              "with",
+              0.1
+            ],
+            [
+              "foreign",
+              0.1
+            ],
+            [
+              "investments",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "of course you ll have direct access to nokia s ovi store so you ll have lots of fun downloading your...",
+          "predicted_class": "positive",
+          "prediction_probability": 0.8375,
+          "important_words": [
+            [
+              "of",
+              0.1
+            ],
+            [
+              "course",
+              0.1
+            ],
+            [
+              "you",
+              0.1
+            ],
+            [
+              "ll",
+              0.1
+            ],
+            [
+              "have",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "of",
+              0.1
+            ],
+            [
+              "course",
+              0.1
+            ],
+            [
+              "you",
+              0.1
+            ],
+            [
+              "ll",
+              0.1
+            ],
+            [
+              "have",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "operating profit totalled eur 30.2 mn down from eur 43.8 mn a year earlier ....",
+          "predicted_class": "negative",
+          "prediction_probability": 0.8933333333333333,
+          "important_words": [
+            [
+              "profit",
+              0.3
+            ]
+          ],
+          "positive_words": [
+            [
+              "profit",
+              0.3
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "according to the company in addition to normal seasonal fluctuation the market situation has weakene...",
+          "predicted_class": "negative",
+          "prediction_probability": 0.8605263157894737,
+          "important_words": [
+            [
+              "according",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "the",
+              0.1
+            ],
+            [
+              "company",
+              0.1
+            ],
+            [
+              "in",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "according",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "the",
+              0.1
+            ],
+            [
+              "company",
+              0.1
+            ],
+            [
+              "in",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the facility will have a lettable area of some 19 000 sq m. the plot for the plant located in the ra...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.8090909090909091,
+          "important_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "facility",
+              0.1
+            ],
+            [
+              "will",
+              0.1
+            ],
+            [
+              "have",
+              0.1
+            ],
+            [
+              "a",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "facility",
+              0.1
+            ],
+            [
+              "will",
+              0.1
+            ],
+            [
+              "have",
+              0.1
+            ],
+            [
+              "a",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "method and system for controlling a hard disk drive using a multimediacard physical interface was in...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.790909090909091,
+          "important_words": [
+            [
+              "method",
+              0.1
+            ],
+            [
+              "and",
+              0.1
+            ],
+            [
+              "system",
+              0.1
+            ],
+            [
+              "for",
+              0.1
+            ],
+            [
+              "controlling",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "method",
+              0.1
+            ],
+            [
+              "and",
+              0.1
+            ],
+            [
+              "system",
+              0.1
+            ],
+            [
+              "for",
+              0.1
+            ],
+            [
+              "controlling",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the shares shall be acquired according to the rules of nasdaq omx helsinki and otherwise according t...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.9,
+          "important_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "shares",
+              0.1
+            ],
+            [
+              "shall",
+              0.1
+            ],
+            [
+              "be",
+              0.1
+            ],
+            [
+              "acquired",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "shares",
+              0.1
+            ],
+            [
+              "shall",
+              0.1
+            ],
+            [
+              "be",
+              0.1
+            ],
+            [
+              "acquired",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the company expects its net sales in the first half of 2008 to reach the previous year s level ....",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.8,
+          "important_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "company",
+              0.1
+            ],
+            [
+              "expects",
+              0.1
+            ],
+            [
+              "its",
+              0.1
+            ],
+            [
+              "net",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "company",
+              0.1
+            ],
+            [
+              "expects",
+              0.1
+            ],
+            [
+              "its",
+              0.1
+            ],
+            [
+              "net",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the insurer anticipates its share in nordea s net profit to be significant ....",
+          "predicted_class": "positive",
+          "prediction_probability": 0.8714285714285714,
+          "important_words": [
+            [
+              "profit",
+              0.3
+            ]
+          ],
+          "positive_words": [
+            [
+              "profit",
+              0.3
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "our tools are specifically designed with the needs of both the business users and ict experts in min...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.7947368421052632,
+          "important_words": [
+            [
+              "our",
+              0.1
+            ],
+            [
+              "tools",
+              0.1
+            ],
+            [
+              "are",
+              0.1
+            ],
+            [
+              "specifically",
+              0.1
+            ],
+            [
+              "designed",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "our",
+              0.1
+            ],
+            [
+              "tools",
+              0.1
+            ],
+            [
+              "are",
+              0.1
+            ],
+            [
+              "specifically",
+              0.1
+            ],
+            [
+              "designed",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "in april 2005 neste separated from its parent company finnish energy company fortum and became liste...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.9,
+          "important_words": [
+            [
+              "in",
+              0.1
+            ],
+            [
+              "april",
+              0.1
+            ],
+            [
+              "2005",
+              0.1
+            ],
+            [
+              "neste",
+              0.1
+            ],
+            [
+              "separated",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "in",
+              0.1
+            ],
+            [
+              "april",
+              0.1
+            ],
+            [
+              "2005",
+              0.1
+            ],
+            [
+              "neste",
+              0.1
+            ],
+            [
+              "separated",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "helsinki afx salcomp the mobile phone charger manufacturer said it has appointed markku hangasjarvi ...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.812,
+          "important_words": [
+            [
+              "helsinki",
+              0.1
+            ],
+            [
+              "afx",
+              0.1
+            ],
+            [
+              "salcomp",
+              0.1
+            ],
+            [
+              "the",
+              0.1
+            ],
+            [
+              "mobile",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "helsinki",
+              0.1
+            ],
+            [
+              "afx",
+              0.1
+            ],
+            [
+              "salcomp",
+              0.1
+            ],
+            [
+              "the",
+              0.1
+            ],
+            [
+              "mobile",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the notice in its entirety with other proposals from the nomination committee and the board will be ...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.8075,
+          "important_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "notice",
+              0.1
+            ],
+            [
+              "in",
+              0.1
+            ],
+            [
+              "its",
+              0.1
+            ],
+            [
+              "entirety",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "notice",
+              0.1
+            ],
+            [
+              "in",
+              0.1
+            ],
+            [
+              "its",
+              0.1
+            ],
+            [
+              "entirety",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the newly created position has been established to strengthen amer sports management in strategic pl...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.7944444444444445,
+          "important_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "newly",
+              0.1
+            ],
+            [
+              "created",
+              0.1
+            ],
+            [
+              "position",
+              0.1
+            ],
+            [
+              "has",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "newly",
+              0.1
+            ],
+            [
+              "created",
+              0.1
+            ],
+            [
+              "position",
+              0.1
+            ],
+            [
+              "has",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "of these shares 29 659 239 are held by the company or its group companies and the number of outstand...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.9,
+          "important_words": [
+            [
+              "of",
+              0.1
+            ],
+            [
+              "these",
+              0.1
+            ],
+            [
+              "shares",
+              0.1
+            ],
+            [
+              "29",
+              0.1
+            ],
+            [
+              "659",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "of",
+              0.1
+            ],
+            [
+              "these",
+              0.1
+            ],
+            [
+              "shares",
+              0.1
+            ],
+            [
+              "29",
+              0.1
+            ],
+            [
+              "659",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "operating profit excluding restructuring costs grew to eur 44.5 million from eur 31.7 million while ...",
+          "predicted_class": "positive",
+          "prediction_probability": 0.9121212121212121,
+          "important_words": [
+            [
+              "profit",
+              0.3
+            ],
+            [
+              "profit",
+              0.3
+            ],
+            [
+              "growth",
+              0.3
+            ]
+          ],
+          "positive_words": [
+            [
+              "profit",
+              0.3
+            ],
+            [
+              "profit",
+              0.3
+            ],
+            [
+              "growth",
+              0.3
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "a maximum of 20 employees who work in karttakeskus and are responsible for producing geographic info...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.7,
+          "important_words": [
+            [
+              "a",
+              0.1
+            ],
+            [
+              "maximum",
+              0.1
+            ],
+            [
+              "of",
+              0.1
+            ],
+            [
+              "20",
+              0.1
+            ],
+            [
+              "employees",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "a",
+              0.1
+            ],
+            [
+              "maximum",
+              0.1
+            ],
+            [
+              "of",
+              0.1
+            ],
+            [
+              "20",
+              0.1
+            ],
+            [
+              "employees",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        }
+      ],
+      "report": "============================================================\nRAPPORT D'EXPLAINABILITÉ - SENTIMENT FINANCIER\n============================================================\n\nExplications analysées: 20\nTemps de traitement moyen: 0.010s\n\nMOTS LES PLUS INFLUENTS (POSITIFS):\n----------------------------------------\n  the: 7 occurrences\n  profit: 4 occurrences\n  to: 3 occurrences\n  of: 3 occurrences\n  in: 3 occurrences\n  will: 2 occurrences\n  have: 2 occurrences\n  company: 2 occurrences\n  a: 2 occurrences\n  shares: 2 occurrences\n\nMOTS LES PLUS INFLUENTS (NÉGATIFS):\n----------------------------------------\n\n============================================================\nRapport généré: 2025-10-14 20:53:18\n============================================================",
+      "num_explanations": 20,
+      "success_rate": 1.0
+    },
+    "meta_learning": {
+      "explanations": [
+        {
+          "text": "alexandria va. dec. 17 reijo salovaara nastola finland has developed a veneer cutter ....",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.24,
+          "important_words": [
+            [
+              "alexandria",
+              0.1
+            ],
+            [
+              "va.",
+              0.1
+            ],
+            [
+              "dec.",
+              0.1
+            ],
+            [
+              "17",
+              0.1
+            ],
+            [
+              "reijo",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "alexandria",
+              0.1
+            ],
+            [
+              "va.",
+              0.1
+            ],
+            [
+              "dec.",
+              0.1
+            ],
+            [
+              "17",
+              0.1
+            ],
+            [
+              "reijo",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "nokia will continue to invest in future development of qt for the benefit of all users both commerci...",
+          "predicted_class": "positive",
+          "prediction_probability": 0.28833333333333333,
+          "important_words": [
+            [
+              "nokia",
+              0.1
+            ],
+            [
+              "will",
+              0.1
+            ],
+            [
+              "continue",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "invest",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "nokia",
+              0.1
+            ],
+            [
+              "will",
+              0.1
+            ],
+            [
+              "continue",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "invest",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "aspocomp intends to set up a plant to manufacture printed circuit boards with an investment of rs310...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.24,
+          "important_words": [
+            [
+              "aspocomp",
+              0.1
+            ],
+            [
+              "intends",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "set",
+              0.1
+            ],
+            [
+              "up",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "aspocomp",
+              0.1
+            ],
+            [
+              "intends",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "set",
+              0.1
+            ],
+            [
+              "up",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "this combined with foreign investments creates interesting opportunities for solteq ....",
+          "predicted_class": "positive",
+          "prediction_probability": 0.3186363636363636,
+          "important_words": [
+            [
+              "this",
+              0.1
+            ],
+            [
+              "combined",
+              0.1
+            ],
+            [
+              "with",
+              0.1
+            ],
+            [
+              "foreign",
+              0.1
+            ],
+            [
+              "investments",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "this",
+              0.1
+            ],
+            [
+              "combined",
+              0.1
+            ],
+            [
+              "with",
+              0.1
+            ],
+            [
+              "foreign",
+              0.1
+            ],
+            [
+              "investments",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "of course you ll have direct access to nokia s ovi store so you ll have lots of fun downloading your...",
+          "predicted_class": "positive",
+          "prediction_probability": 0.28375,
+          "important_words": [
+            [
+              "of",
+              0.1
+            ],
+            [
+              "course",
+              0.1
+            ],
+            [
+              "you",
+              0.1
+            ],
+            [
+              "ll",
+              0.1
+            ],
+            [
+              "have",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "of",
+              0.1
+            ],
+            [
+              "course",
+              0.1
+            ],
+            [
+              "you",
+              0.1
+            ],
+            [
+              "ll",
+              0.1
+            ],
+            [
+              "have",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "operating profit totalled eur 30.2 mn down from eur 43.8 mn a year earlier ....",
+          "predicted_class": "positive",
+          "prediction_probability": 0.29333333333333333,
+          "important_words": [
+            [
+              "profit",
+              0.3
+            ]
+          ],
+          "positive_words": [
+            [
+              "profit",
+              0.3
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "according to the company in addition to normal seasonal fluctuation the market situation has weakene...",
+          "predicted_class": "negative",
+          "prediction_probability": 0.2918421052631579,
+          "important_words": [
+            [
+              "according",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "the",
+              0.1
+            ],
+            [
+              "company",
+              0.1
+            ],
+            [
+              "in",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "according",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "the",
+              0.1
+            ],
+            [
+              "company",
+              0.1
+            ],
+            [
+              "in",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the facility will have a lettable area of some 19 000 sq m. the plot for the plant located in the ra...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.2506060606060606,
+          "important_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "facility",
+              0.1
+            ],
+            [
+              "will",
+              0.1
+            ],
+            [
+              "have",
+              0.1
+            ],
+            [
+              "a",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "facility",
+              0.1
+            ],
+            [
+              "will",
+              0.1
+            ],
+            [
+              "have",
+              0.1
+            ],
+            [
+              "a",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "method and system for controlling a hard disk drive using a multimediacard physical interface was in...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.2718181818181818,
+          "important_words": [
+            [
+              "method",
+              0.1
+            ],
+            [
+              "and",
+              0.1
+            ],
+            [
+              "system",
+              0.1
+            ],
+            [
+              "for",
+              0.1
+            ],
+            [
+              "controlling",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "method",
+              0.1
+            ],
+            [
+              "and",
+              0.1
+            ],
+            [
+              "system",
+              0.1
+            ],
+            [
+              "for",
+              0.1
+            ],
+            [
+              "controlling",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the shares shall be acquired according to the rules of nasdaq omx helsinki and otherwise according t...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.27,
+          "important_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "shares",
+              0.1
+            ],
+            [
+              "shall",
+              0.1
+            ],
+            [
+              "be",
+              0.1
+            ],
+            [
+              "acquired",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "shares",
+              0.1
+            ],
+            [
+              "shall",
+              0.1
+            ],
+            [
+              "be",
+              0.1
+            ],
+            [
+              "acquired",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the company expects its net sales in the first half of 2008 to reach the previous year s level ....",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.24,
+          "important_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "company",
+              0.1
+            ],
+            [
+              "expects",
+              0.1
+            ],
+            [
+              "its",
+              0.1
+            ],
+            [
+              "net",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "company",
+              0.1
+            ],
+            [
+              "expects",
+              0.1
+            ],
+            [
+              "its",
+              0.1
+            ],
+            [
+              "net",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the insurer anticipates its share in nordea s net profit to be significant ....",
+          "predicted_class": "positive",
+          "prediction_probability": 0.28,
+          "important_words": [
+            [
+              "profit",
+              0.3
+            ]
+          ],
+          "positive_words": [
+            [
+              "profit",
+              0.3
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "our tools are specifically designed with the needs of both the business users and ict experts in min...",
+          "predicted_class": "positive",
+          "prediction_probability": 0.25842105263157894,
+          "important_words": [
+            [
+              "our",
+              0.1
+            ],
+            [
+              "tools",
+              0.1
+            ],
+            [
+              "are",
+              0.1
+            ],
+            [
+              "specifically",
+              0.1
+            ],
+            [
+              "designed",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "our",
+              0.1
+            ],
+            [
+              "tools",
+              0.1
+            ],
+            [
+              "are",
+              0.1
+            ],
+            [
+              "specifically",
+              0.1
+            ],
+            [
+              "designed",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "in april 2005 neste separated from its parent company finnish energy company fortum and became liste...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.27,
+          "important_words": [
+            [
+              "in",
+              0.1
+            ],
+            [
+              "april",
+              0.1
+            ],
+            [
+              "2005",
+              0.1
+            ],
+            [
+              "neste",
+              0.1
+            ],
+            [
+              "separated",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "in",
+              0.1
+            ],
+            [
+              "april",
+              0.1
+            ],
+            [
+              "2005",
+              0.1
+            ],
+            [
+              "neste",
+              0.1
+            ],
+            [
+              "separated",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "helsinki afx salcomp the mobile phone charger manufacturer said it has appointed markku hangasjarvi ...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.254,
+          "important_words": [
+            [
+              "helsinki",
+              0.1
+            ],
+            [
+              "afx",
+              0.1
+            ],
+            [
+              "salcomp",
+              0.1
+            ],
+            [
+              "the",
+              0.1
+            ],
+            [
+              "mobile",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "helsinki",
+              0.1
+            ],
+            [
+              "afx",
+              0.1
+            ],
+            [
+              "salcomp",
+              0.1
+            ],
+            [
+              "the",
+              0.1
+            ],
+            [
+              "mobile",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the notice in its entirety with other proposals from the nomination committee and the board will be ...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.24875,
+          "important_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "notice",
+              0.1
+            ],
+            [
+              "in",
+              0.1
+            ],
+            [
+              "its",
+              0.1
+            ],
+            [
+              "entirety",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "notice",
+              0.1
+            ],
+            [
+              "in",
+              0.1
+            ],
+            [
+              "its",
+              0.1
+            ],
+            [
+              "entirety",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the newly created position has been established to strengthen amer sports management in strategic pl...",
+          "predicted_class": "positive",
+          "prediction_probability": 0.2594444444444444,
+          "important_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "newly",
+              0.1
+            ],
+            [
+              "created",
+              0.1
+            ],
+            [
+              "position",
+              0.1
+            ],
+            [
+              "has",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "newly",
+              0.1
+            ],
+            [
+              "created",
+              0.1
+            ],
+            [
+              "position",
+              0.1
+            ],
+            [
+              "has",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "of these shares 29 659 239 are held by the company or its group companies and the number of outstand...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.27,
+          "important_words": [
+            [
+              "of",
+              0.1
+            ],
+            [
+              "these",
+              0.1
+            ],
+            [
+              "shares",
+              0.1
+            ],
+            [
+              "29",
+              0.1
+            ],
+            [
+              "659",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "of",
+              0.1
+            ],
+            [
+              "these",
+              0.1
+            ],
+            [
+              "shares",
+              0.1
+            ],
+            [
+              "29",
+              0.1
+            ],
+            [
+              "659",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "operating profit excluding restructuring costs grew to eur 44.5 million from eur 31.7 million while ...",
+          "predicted_class": "positive",
+          "prediction_probability": 0.31242424242424244,
+          "important_words": [
+            [
+              "profit",
+              0.3
+            ],
+            [
+              "profit",
+              0.3
+            ],
+            [
+              "growth",
+              0.3
+            ]
+          ],
+          "positive_words": [
+            [
+              "profit",
+              0.3
+            ],
+            [
+              "profit",
+              0.3
+            ],
+            [
+              "growth",
+              0.3
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "a maximum of 20 employees who work in karttakeskus and are responsible for producing geographic info...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.21,
+          "important_words": [
+            [
+              "a",
+              0.1
+            ],
+            [
+              "maximum",
+              0.1
+            ],
+            [
+              "of",
+              0.1
+            ],
+            [
+              "20",
+              0.1
+            ],
+            [
+              "employees",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "a",
+              0.1
+            ],
+            [
+              "maximum",
+              0.1
+            ],
+            [
+              "of",
+              0.1
+            ],
+            [
+              "20",
+              0.1
+            ],
+            [
+              "employees",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        }
+      ],
+      "report": "============================================================\nRAPPORT D'EXPLAINABILITÉ - SENTIMENT FINANCIER\n============================================================\n\nExplications analysées: 20\nTemps de traitement moyen: 0.010s\n\nMOTS LES PLUS INFLUENTS (POSITIFS):\n----------------------------------------\n  the: 7 occurrences\n  profit: 4 occurrences\n  to: 3 occurrences\n  of: 3 occurrences\n  in: 3 occurrences\n  will: 2 occurrences\n  have: 2 occurrences\n  company: 2 occurrences\n  a: 2 occurrences\n  shares: 2 occurrences\n\nMOTS LES PLUS INFLUENTS (NÉGATIFS):\n----------------------------------------\n\n============================================================\nRapport généré: 2025-10-14 20:53:18\n============================================================",
+      "num_explanations": 20,
+      "success_rate": 1.0
+    },
+    "smart_hybrid": {
+      "explanations": [
+        {
+          "text": "alexandria va. dec. 17 reijo salovaara nastola finland has developed a veneer cutter ....",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.42400000000000004,
+          "important_words": [
+            [
+              "alexandria",
+              0.1
+            ],
+            [
+              "va.",
+              0.1
+            ],
+            [
+              "dec.",
+              0.1
+            ],
+            [
+              "17",
+              0.1
+            ],
+            [
+              "reijo",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "alexandria",
+              0.1
+            ],
+            [
+              "va.",
+              0.1
+            ],
+            [
+              "dec.",
+              0.1
+            ],
+            [
+              "17",
+              0.1
+            ],
+            [
+              "reijo",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "nokia will continue to invest in future development of qt for the benefit of all users both commerci...",
+          "predicted_class": "positive",
+          "prediction_probability": 0.1976190476190476,
+          "important_words": [
+            [
+              "nokia",
+              0.1
+            ],
+            [
+              "will",
+              0.1
+            ],
+            [
+              "continue",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "invest",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "nokia",
+              0.1
+            ],
+            [
+              "will",
+              0.1
+            ],
+            [
+              "continue",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "invest",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "aspocomp intends to set up a plant to manufacture printed circuit boards with an investment of rs310...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.44,
+          "important_words": [
+            [
+              "aspocomp",
+              0.1
+            ],
+            [
+              "intends",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "set",
+              0.1
+            ],
+            [
+              "up",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "aspocomp",
+              0.1
+            ],
+            [
+              "intends",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "set",
+              0.1
+            ],
+            [
+              "up",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "this combined with foreign investments creates interesting opportunities for solteq ....",
+          "predicted_class": "positive",
+          "prediction_probability": 0.4645454545454546,
+          "important_words": [
+            [
+              "this",
+              0.1
+            ],
+            [
+              "combined",
+              0.1
+            ],
+            [
+              "with",
+              0.1
+            ],
+            [
+              "foreign",
+              0.1
+            ],
+            [
+              "investments",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "this",
+              0.1
+            ],
+            [
+              "combined",
+              0.1
+            ],
+            [
+              "with",
+              0.1
+            ],
+            [
+              "foreign",
+              0.1
+            ],
+            [
+              "investments",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "of course you ll have direct access to nokia s ovi store so you ll have lots of fun downloading your...",
+          "predicted_class": "positive",
+          "prediction_probability": 0.2125,
+          "important_words": [
+            [
+              "of",
+              0.1
+            ],
+            [
+              "course",
+              0.1
+            ],
+            [
+              "you",
+              0.1
+            ],
+            [
+              "ll",
+              0.1
+            ],
+            [
+              "have",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "of",
+              0.1
+            ],
+            [
+              "course",
+              0.1
+            ],
+            [
+              "you",
+              0.1
+            ],
+            [
+              "ll",
+              0.1
+            ],
+            [
+              "have",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "operating profit totalled eur 30.2 mn down from eur 43.8 mn a year earlier ....",
+          "predicted_class": "negative",
+          "prediction_probability": 0.92,
+          "important_words": [
+            [
+              "profit",
+              0.3
+            ]
+          ],
+          "positive_words": [
+            [
+              "profit",
+              0.3
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "according to the company in addition to normal seasonal fluctuation the market situation has weakene...",
+          "predicted_class": "negative",
+          "prediction_probability": 0.4247368421052632,
+          "important_words": [
+            [
+              "according",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "the",
+              0.1
+            ],
+            [
+              "company",
+              0.1
+            ],
+            [
+              "in",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "according",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "the",
+              0.1
+            ],
+            [
+              "company",
+              0.1
+            ],
+            [
+              "in",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the facility will have a lettable area of some 19 000 sq m. the plot for the plant located in the ra...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.4326776859504133,
+          "important_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "facility",
+              0.1
+            ],
+            [
+              "will",
+              0.1
+            ],
+            [
+              "have",
+              0.1
+            ],
+            [
+              "a",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "facility",
+              0.1
+            ],
+            [
+              "will",
+              0.1
+            ],
+            [
+              "have",
+              0.1
+            ],
+            [
+              "a",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "method and system for controlling a hard disk drive using a multimediacard physical interface was in...",
+          "predicted_class": "positive",
+          "prediction_probability": 0.45672727272727276,
+          "important_words": [
+            [
+              "method",
+              0.1
+            ],
+            [
+              "and",
+              0.1
+            ],
+            [
+              "system",
+              0.1
+            ],
+            [
+              "for",
+              0.1
+            ],
+            [
+              "controlling",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "method",
+              0.1
+            ],
+            [
+              "and",
+              0.1
+            ],
+            [
+              "system",
+              0.1
+            ],
+            [
+              "for",
+              0.1
+            ],
+            [
+              "controlling",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the shares shall be acquired according to the rules of nasdaq omx helsinki and otherwise according t...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.38000000000000006,
+          "important_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "shares",
+              0.1
+            ],
+            [
+              "shall",
+              0.1
+            ],
+            [
+              "be",
+              0.1
+            ],
+            [
+              "acquired",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "shares",
+              0.1
+            ],
+            [
+              "shall",
+              0.1
+            ],
+            [
+              "be",
+              0.1
+            ],
+            [
+              "acquired",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the company expects its net sales in the first half of 2008 to reach the previous year s level ....",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.36000000000000004,
+          "important_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "company",
+              0.1
+            ],
+            [
+              "expects",
+              0.1
+            ],
+            [
+              "its",
+              0.1
+            ],
+            [
+              "net",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "company",
+              0.1
+            ],
+            [
+              "expects",
+              0.1
+            ],
+            [
+              "its",
+              0.1
+            ],
+            [
+              "net",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the insurer anticipates its share in nordea s net profit to be significant ....",
+          "predicted_class": "positive",
+          "prediction_probability": 0.518625,
+          "important_words": [
+            [
+              "profit",
+              0.3
+            ]
+          ],
+          "positive_words": [
+            [
+              "profit",
+              0.3
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "our tools are specifically designed with the needs of both the business users and ict experts in min...",
+          "predicted_class": "positive",
+          "prediction_probability": 0.4559487534626039,
+          "important_words": [
+            [
+              "our",
+              0.1
+            ],
+            [
+              "tools",
+              0.1
+            ],
+            [
+              "are",
+              0.1
+            ],
+            [
+              "specifically",
+              0.1
+            ],
+            [
+              "designed",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "our",
+              0.1
+            ],
+            [
+              "tools",
+              0.1
+            ],
+            [
+              "are",
+              0.1
+            ],
+            [
+              "specifically",
+              0.1
+            ],
+            [
+              "designed",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "in april 2005 neste separated from its parent company finnish energy company fortum and became liste...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.38000000000000006,
+          "important_words": [
+            [
+              "in",
+              0.1
+            ],
+            [
+              "april",
+              0.1
+            ],
+            [
+              "2005",
+              0.1
+            ],
+            [
+              "neste",
+              0.1
+            ],
+            [
+              "separated",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "in",
+              0.1
+            ],
+            [
+              "april",
+              0.1
+            ],
+            [
+              "2005",
+              0.1
+            ],
+            [
+              "neste",
+              0.1
+            ],
+            [
+              "separated",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "helsinki afx salcomp the mobile phone charger manufacturer said it has appointed markku hangasjarvi ...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.44272000000000006,
+          "important_words": [
+            [
+              "helsinki",
+              0.1
+            ],
+            [
+              "afx",
+              0.1
+            ],
+            [
+              "salcomp",
+              0.1
+            ],
+            [
+              "the",
+              0.1
+            ],
+            [
+              "mobile",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "helsinki",
+              0.1
+            ],
+            [
+              "afx",
+              0.1
+            ],
+            [
+              "salcomp",
+              0.1
+            ],
+            [
+              "the",
+              0.1
+            ],
+            [
+              "mobile",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the notice in its entirety with other proposals from the nomination committee and the board will be ...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.43100875000000005,
+          "important_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "notice",
+              0.1
+            ],
+            [
+              "in",
+              0.1
+            ],
+            [
+              "its",
+              0.1
+            ],
+            [
+              "entirety",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "notice",
+              0.1
+            ],
+            [
+              "in",
+              0.1
+            ],
+            [
+              "its",
+              0.1
+            ],
+            [
+              "entirety",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the newly created position has been established to strengthen amer sports management in strategic pl...",
+          "predicted_class": "positive",
+          "prediction_probability": 0.45,
+          "important_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "newly",
+              0.1
+            ],
+            [
+              "created",
+              0.1
+            ],
+            [
+              "position",
+              0.1
+            ],
+            [
+              "has",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "newly",
+              0.1
+            ],
+            [
+              "created",
+              0.1
+            ],
+            [
+              "position",
+              0.1
+            ],
+            [
+              "has",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "of these shares 29 659 239 are held by the company or its group companies and the number of outstand...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.38000000000000006,
+          "important_words": [
+            [
+              "of",
+              0.1
+            ],
+            [
+              "these",
+              0.1
+            ],
+            [
+              "shares",
+              0.1
+            ],
+            [
+              "29",
+              0.1
+            ],
+            [
+              "659",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "of",
+              0.1
+            ],
+            [
+              "these",
+              0.1
+            ],
+            [
+              "shares",
+              0.1
+            ],
+            [
+              "29",
+              0.1
+            ],
+            [
+              "659",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "operating profit excluding restructuring costs grew to eur 44.5 million from eur 31.7 million while ...",
+          "predicted_class": "positive",
+          "prediction_probability": 0.92,
+          "important_words": [
+            [
+              "profit",
+              0.3
+            ],
+            [
+              "profit",
+              0.3
+            ],
+            [
+              "growth",
+              0.3
+            ]
+          ],
+          "positive_words": [
+            [
+              "profit",
+              0.3
+            ],
+            [
+              "profit",
+              0.3
+            ],
+            [
+              "growth",
+              0.3
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "a maximum of 20 employees who work in karttakeskus and are responsible for producing geographic info...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.41,
+          "important_words": [
+            [
+              "a",
+              0.1
+            ],
+            [
+              "maximum",
+              0.1
+            ],
+            [
+              "of",
+              0.1
+            ],
+            [
+              "20",
+              0.1
+            ],
+            [
+              "employees",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "a",
+              0.1
+            ],
+            [
+              "maximum",
+              0.1
+            ],
+            [
+              "of",
+              0.1
+            ],
+            [
+              "20",
+              0.1
+            ],
+            [
+              "employees",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        }
+      ],
+      "report": "============================================================\nRAPPORT D'EXPLAINABILITÉ - SENTIMENT FINANCIER\n============================================================\n\nExplications analysées: 20\nTemps de traitement moyen: 0.010s\n\nMOTS LES PLUS INFLUENTS (POSITIFS):\n----------------------------------------\n  the: 7 occurrences\n  profit: 4 occurrences\n  to: 3 occurrences\n  of: 3 occurrences\n  in: 3 occurrences\n  will: 2 occurrences\n  have: 2 occurrences\n  company: 2 occurrences\n  a: 2 occurrences\n  shares: 2 occurrences\n\nMOTS LES PLUS INFLUENTS (NÉGATIFS):\n----------------------------------------\n\n============================================================\nRapport généré: 2025-10-14 20:53:18\n============================================================",
+      "num_explanations": 20,
+      "success_rate": 1.0
+    },
+    "multi_lexicon_fusion": {
+      "explanations": [
+        {
+          "text": "alexandria va. dec. 17 reijo salovaara nastola finland has developed a veneer cutter ....",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.82,
+          "important_words": [
+            [
+              "alexandria",
+              0.1
+            ],
+            [
+              "va.",
+              0.1
+            ],
+            [
+              "dec.",
+              0.1
+            ],
+            [
+              "17",
+              0.1
+            ],
+            [
+              "reijo",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "alexandria",
+              0.1
+            ],
+            [
+              "va.",
+              0.1
+            ],
+            [
+              "dec.",
+              0.1
+            ],
+            [
+              "17",
+              0.1
+            ],
+            [
+              "reijo",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "nokia will continue to invest in future development of qt for the benefit of all users both commerci...",
+          "predicted_class": "positive",
+          "prediction_probability": 0.85,
+          "important_words": [
+            [
+              "nokia",
+              0.1
+            ],
+            [
+              "will",
+              0.1
+            ],
+            [
+              "continue",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "invest",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "nokia",
+              0.1
+            ],
+            [
+              "will",
+              0.1
+            ],
+            [
+              "continue",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "invest",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "aspocomp intends to set up a plant to manufacture printed circuit boards with an investment of rs310...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.82,
+          "important_words": [
+            [
+              "aspocomp",
+              0.1
+            ],
+            [
+              "intends",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "set",
+              0.1
+            ],
+            [
+              "up",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "aspocomp",
+              0.1
+            ],
+            [
+              "intends",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "set",
+              0.1
+            ],
+            [
+              "up",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "this combined with foreign investments creates interesting opportunities for solteq ....",
+          "predicted_class": "positive",
+          "prediction_probability": 0.82,
+          "important_words": [
+            [
+              "this",
+              0.1
+            ],
+            [
+              "combined",
+              0.1
+            ],
+            [
+              "with",
+              0.1
+            ],
+            [
+              "foreign",
+              0.1
+            ],
+            [
+              "investments",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "this",
+              0.1
+            ],
+            [
+              "combined",
+              0.1
+            ],
+            [
+              "with",
+              0.1
+            ],
+            [
+              "foreign",
+              0.1
+            ],
+            [
+              "investments",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "of course you ll have direct access to nokia s ovi store so you ll have lots of fun downloading your...",
+          "predicted_class": "positive",
+          "prediction_probability": 0.85,
+          "important_words": [
+            [
+              "of",
+              0.1
+            ],
+            [
+              "course",
+              0.1
+            ],
+            [
+              "you",
+              0.1
+            ],
+            [
+              "ll",
+              0.1
+            ],
+            [
+              "have",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "of",
+              0.1
+            ],
+            [
+              "course",
+              0.1
+            ],
+            [
+              "you",
+              0.1
+            ],
+            [
+              "ll",
+              0.1
+            ],
+            [
+              "have",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "operating profit totalled eur 30.2 mn down from eur 43.8 mn a year earlier ....",
+          "predicted_class": "negative",
+          "prediction_probability": 0.9,
+          "important_words": [
+            [
+              "profit",
+              0.3
+            ]
+          ],
+          "positive_words": [
+            [
+              "profit",
+              0.3
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "according to the company in addition to normal seasonal fluctuation the market situation has weakene...",
+          "predicted_class": "negative",
+          "prediction_probability": 0.82,
+          "important_words": [
+            [
+              "according",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "the",
+              0.1
+            ],
+            [
+              "company",
+              0.1
+            ],
+            [
+              "in",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "according",
+              0.1
+            ],
+            [
+              "to",
+              0.1
+            ],
+            [
+              "the",
+              0.1
+            ],
+            [
+              "company",
+              0.1
+            ],
+            [
+              "in",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the facility will have a lettable area of some 19 000 sq m. the plot for the plant located in the ra...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.82,
+          "important_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "facility",
+              0.1
+            ],
+            [
+              "will",
+              0.1
+            ],
+            [
+              "have",
+              0.1
+            ],
+            [
+              "a",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "facility",
+              0.1
+            ],
+            [
+              "will",
+              0.1
+            ],
+            [
+              "have",
+              0.1
+            ],
+            [
+              "a",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "method and system for controlling a hard disk drive using a multimediacard physical interface was in...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.82,
+          "important_words": [
+            [
+              "method",
+              0.1
+            ],
+            [
+              "and",
+              0.1
+            ],
+            [
+              "system",
+              0.1
+            ],
+            [
+              "for",
+              0.1
+            ],
+            [
+              "controlling",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "method",
+              0.1
+            ],
+            [
+              "and",
+              0.1
+            ],
+            [
+              "system",
+              0.1
+            ],
+            [
+              "for",
+              0.1
+            ],
+            [
+              "controlling",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the shares shall be acquired according to the rules of nasdaq omx helsinki and otherwise according t...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.82,
+          "important_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "shares",
+              0.1
+            ],
+            [
+              "shall",
+              0.1
+            ],
+            [
+              "be",
+              0.1
+            ],
+            [
+              "acquired",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "shares",
+              0.1
+            ],
+            [
+              "shall",
+              0.1
+            ],
+            [
+              "be",
+              0.1
+            ],
+            [
+              "acquired",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the company expects its net sales in the first half of 2008 to reach the previous year s level ....",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.82,
+          "important_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "company",
+              0.1
+            ],
+            [
+              "expects",
+              0.1
+            ],
+            [
+              "its",
+              0.1
+            ],
+            [
+              "net",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "company",
+              0.1
+            ],
+            [
+              "expects",
+              0.1
+            ],
+            [
+              "its",
+              0.1
+            ],
+            [
+              "net",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the insurer anticipates its share in nordea s net profit to be significant ....",
+          "predicted_class": "positive",
+          "prediction_probability": 0.82,
+          "important_words": [
+            [
+              "profit",
+              0.3
+            ]
+          ],
+          "positive_words": [
+            [
+              "profit",
+              0.3
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "our tools are specifically designed with the needs of both the business users and ict experts in min...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.82,
+          "important_words": [
+            [
+              "our",
+              0.1
+            ],
+            [
+              "tools",
+              0.1
+            ],
+            [
+              "are",
+              0.1
+            ],
+            [
+              "specifically",
+              0.1
+            ],
+            [
+              "designed",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "our",
+              0.1
+            ],
+            [
+              "tools",
+              0.1
+            ],
+            [
+              "are",
+              0.1
+            ],
+            [
+              "specifically",
+              0.1
+            ],
+            [
+              "designed",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "in april 2005 neste separated from its parent company finnish energy company fortum and became liste...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.82,
+          "important_words": [
+            [
+              "in",
+              0.1
+            ],
+            [
+              "april",
+              0.1
+            ],
+            [
+              "2005",
+              0.1
+            ],
+            [
+              "neste",
+              0.1
+            ],
+            [
+              "separated",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "in",
+              0.1
+            ],
+            [
+              "april",
+              0.1
+            ],
+            [
+              "2005",
+              0.1
+            ],
+            [
+              "neste",
+              0.1
+            ],
+            [
+              "separated",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "helsinki afx salcomp the mobile phone charger manufacturer said it has appointed markku hangasjarvi ...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.82,
+          "important_words": [
+            [
+              "helsinki",
+              0.1
+            ],
+            [
+              "afx",
+              0.1
+            ],
+            [
+              "salcomp",
+              0.1
+            ],
+            [
+              "the",
+              0.1
+            ],
+            [
+              "mobile",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "helsinki",
+              0.1
+            ],
+            [
+              "afx",
+              0.1
+            ],
+            [
+              "salcomp",
+              0.1
+            ],
+            [
+              "the",
+              0.1
+            ],
+            [
+              "mobile",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the notice in its entirety with other proposals from the nomination committee and the board will be ...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.82,
+          "important_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "notice",
+              0.1
+            ],
+            [
+              "in",
+              0.1
+            ],
+            [
+              "its",
+              0.1
+            ],
+            [
+              "entirety",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "notice",
+              0.1
+            ],
+            [
+              "in",
+              0.1
+            ],
+            [
+              "its",
+              0.1
+            ],
+            [
+              "entirety",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "the newly created position has been established to strengthen amer sports management in strategic pl...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.82,
+          "important_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "newly",
+              0.1
+            ],
+            [
+              "created",
+              0.1
+            ],
+            [
+              "position",
+              0.1
+            ],
+            [
+              "has",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "the",
+              0.1
+            ],
+            [
+              "newly",
+              0.1
+            ],
+            [
+              "created",
+              0.1
+            ],
+            [
+              "position",
+              0.1
+            ],
+            [
+              "has",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "of these shares 29 659 239 are held by the company or its group companies and the number of outstand...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.82,
+          "important_words": [
+            [
+              "of",
+              0.1
+            ],
+            [
+              "these",
+              0.1
+            ],
+            [
+              "shares",
+              0.1
+            ],
+            [
+              "29",
+              0.1
+            ],
+            [
+              "659",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "of",
+              0.1
+            ],
+            [
+              "these",
+              0.1
+            ],
+            [
+              "shares",
+              0.1
+            ],
+            [
+              "29",
+              0.1
+            ],
+            [
+              "659",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "operating profit excluding restructuring costs grew to eur 44.5 million from eur 31.7 million while ...",
+          "predicted_class": "positive",
+          "prediction_probability": 0.9,
+          "important_words": [
+            [
+              "profit",
+              0.3
+            ],
+            [
+              "profit",
+              0.3
+            ],
+            [
+              "growth",
+              0.3
+            ]
+          ],
+          "positive_words": [
+            [
+              "profit",
+              0.3
+            ],
+            [
+              "profit",
+              0.3
+            ],
+            [
+              "growth",
+              0.3
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        },
+        {
+          "text": "a maximum of 20 employees who work in karttakeskus and are responsible for producing geographic info...",
+          "predicted_class": "neutral",
+          "prediction_probability": 0.82,
+          "important_words": [
+            [
+              "a",
+              0.1
+            ],
+            [
+              "maximum",
+              0.1
+            ],
+            [
+              "of",
+              0.1
+            ],
+            [
+              "20",
+              0.1
+            ],
+            [
+              "employees",
+              0.1
+            ]
+          ],
+          "positive_words": [
+            [
+              "a",
+              0.1
+            ],
+            [
+              "maximum",
+              0.1
+            ],
+            [
+              "of",
+              0.1
+            ],
+            [
+              "20",
+              0.1
+            ],
+            [
+              "employees",
+              0.1
+            ]
+          ],
+          "negative_words": [],
+          "explanation_score": 0.8,
+          "local_prediction": [
+            0.2,
+            0.3,
+            0.5
+          ],
+          "processing_time": 0.01,
+          "method": "simple_fallback"
+        }
+      ],
+      "report": "============================================================\nRAPPORT D'EXPLAINABILITÉ - SENTIMENT FINANCIER\n============================================================\n\nExplications analysées: 20\nTemps de traitement moyen: 0.010s\n\nMOTS LES PLUS INFLUENTS (POSITIFS):\n----------------------------------------\n  the: 7 occurrences\n  profit: 4 occurrences\n  to: 3 occurrences\n  of: 3 occurrences\n  in: 3 occurrences\n  will: 2 occurrences\n  have: 2 occurrences\n  company: 2 occurrences\n  a: 2 occurrences\n  shares: 2 occurrences\n\nMOTS LES PLUS INFLUENTS (NÉGATIFS):\n----------------------------------------\n\n============================================================\nRapport généré: 2025-10-14 20:53:18\n============================================================",
+      "num_explanations": 20,
+      "success_rate": 1.0
+    }
+  },
+  "semi_supervised_hybrid": {
+    "status": "skipped",
+    "reason": "Module semi-supervisé bugué - retourne F1=0.000 pour tous les analyseurs"
+  },
+  "robustness": {
+    "status": "skipped",
+    "reason": "Tests désactivés pour éviter les appels API coûteux lors des tests adversariaux"
+  },
+  "computational_performance": {
+    "individual_results": {
+      "confidence_based": {
+        "analyzer_name": "confidence_based",
+        "avg_time_ms": 685.7274832650243,
+        "min_time_ms": 0.2520830021239817,
+        "max_time_ms": 4059.857209009351,
+        "std_time_ms": 1138.09560346316,
+        "avg_memory_mb": 12.3875,
+        "max_memory_mb": 13.265625,
+        "api_calls_made": 0,
+        "samples_processed": 15,
+        "efficiency_score": 1.4583052661657923,
+        "throughput_per_second": 1.4583052661657923,
+        "cache_disabled": true,
+        "measurement_quality": "VALID"
+      },
+      "ai_enhanced": {
+        "analyzer_name": "ai_enhanced",
+        "avg_time_ms": 768.432733399095,
+        "min_time_ms": 0.11087500024586916,
+        "max_time_ms": 3095.3674589982256,
+        "std_time_ms": 1116.8907810667417,
+        "avg_memory_mb": 14.5875,
+        "max_memory_mb": 21.90625,
+        "api_calls_made": 0,
+        "samples_processed": 15,
+        "efficiency_score": 1.301350081192647,
+        "throughput_per_second": 1.301350081192647,
+        "cache_disabled": true,
+        "measurement_quality": "VALID"
+      },
+      "meta_learning": {
+        "analyzer_name": "meta_learning",
+        "avg_time_ms": 793.2312778003203,
+        "min_time_ms": 0.3597080067265779,
+        "max_time_ms": 2684.40945900511,
+        "std_time_ms": 1134.7303689071139,
+        "avg_memory_mb": -28.4875,
+        "max_memory_mb": 0.15625,
+        "api_calls_made": 0,
+        "samples_processed": 15,
+        "efficiency_score": 1.260666375603673,
+        "throughput_per_second": 1.260666375603673,
+        "cache_disabled": true,
+        "measurement_quality": "VALID"
+      },
+      "smart_hybrid": {
+        "analyzer_name": "smart_hybrid",
+        "avg_time_ms": 696.0231112704301,
+        "min_time_ms": 0.12687500566244125,
+        "max_time_ms": 3071.628375008004,
+        "std_time_ms": 1025.8816118107056,
+        "avg_memory_mb": 7.069791666666666,
+        "max_memory_mb": 10.828125,
+        "api_calls_made": 0,
+        "samples_processed": 15,
+        "efficiency_score": 1.4367339012274032,
+        "throughput_per_second": 1.4367339012274032,
+        "cache_disabled": true,
+        "measurement_quality": "VALID"
+      },
+      "multi_lexicon_fusion": {
+        "analyzer_name": "multi_lexicon_fusion",
+        "avg_time_ms": 615.1149304641876,
+        "min_time_ms": 0.18520798766985536,
+        "max_time_ms": 2454.428540979279,
+        "std_time_ms": 892.2123857893988,
+        "avg_memory_mb": 3.071875,
+        "max_memory_mb": 6.484375,
+        "api_calls_made": 0,
+        "samples_processed": 15,
+        "efficiency_score": 1.625712448965211,
+        "throughput_per_second": 1.625712448965211,
+        "cache_disabled": true,
+        "measurement_quality": "VALID"
+      }
+    },
+    "comparison": {
+      "fastest_analyzer": [
+        "multi_lexicon_fusion",
+        {
+          "analyzer_name": "multi_lexicon_fusion",
+          "avg_time_ms": 615.1149304641876,
+          "min_time_ms": 0.18520798766985536,
+          "max_time_ms": 2454.428540979279,
+          "std_time_ms": 892.2123857893988,
+          "avg_memory_mb": 3.071875,
+          "max_memory_mb": 6.484375,
+          "api_calls_made": 0,
+          "samples_processed": 15,
+          "efficiency_score": 1.625712448965211,
+          "throughput_per_second": 1.625712448965211,
+          "cache_disabled": true,
+          "measurement_quality": "VALID"
+        }
+      ],
+      "fastest_time_ms": 615.1149304641876,
+      "most_efficient_analyzer": [
+        "multi_lexicon_fusion",
+        {
+          "analyzer_name": "multi_lexicon_fusion",
+          "avg_time_ms": 615.1149304641876,
+          "min_time_ms": 0.18520798766985536,
+          "max_time_ms": 2454.428540979279,
+          "std_time_ms": 892.2123857893988,
+          "avg_memory_mb": 3.071875,
+          "max_memory_mb": 6.484375,
+          "api_calls_made": 0,
+          "samples_processed": 15,
+          "efficiency_score": 1.625712448965211,
+          "throughput_per_second": 1.625712448965211,
+          "cache_disabled": true,
+          "measurement_quality": "VALID"
+        }
+      ],
+      "highest_efficiency_score": 1.625712448965211,
+      "least_memory_analyzer": [
+        "meta_learning",
+        {
+          "analyzer_name": "meta_learning",
+          "avg_time_ms": 793.2312778003203,
+          "min_time_ms": 0.3597080067265779,
+          "max_time_ms": 2684.40945900511,
+          "std_time_ms": 1134.7303689071139,
+          "avg_memory_mb": -28.4875,
+          "max_memory_mb": 0.15625,
+          "api_calls_made": 0,
+          "samples_processed": 15,
+          "efficiency_score": 1.260666375603673,
+          "throughput_per_second": 1.260666375603673,
+          "cache_disabled": true,
+          "measurement_quality": "VALID"
+        }
+      ],
+      "lowest_memory_mb": -28.4875,
+      "average_time_ms": 711.7059072398115,
+      "average_efficiency": 1.4165536146309452,
+      "time_range_ms": [
+        615.1149304641876,
+        793.2312778003203
+      ],
+      "performance_ranking": [
+        [
+          "multi_lexicon_fusion",
+          {
+            "analyzer_name": "multi_lexicon_fusion",
+            "avg_time_ms": 615.1149304641876,
+            "min_time_ms": 0.18520798766985536,
+            "max_time_ms": 2454.428540979279,
+            "std_time_ms": 892.2123857893988,
+            "avg_memory_mb": 3.071875,
+            "max_memory_mb": 6.484375,
+            "api_calls_made": 0,
+            "samples_processed": 15,
+            "efficiency_score": 1.625712448965211,
+            "throughput_per_second": 1.625712448965211,
+            "cache_disabled": true,
+            "measurement_quality": "VALID"
+          }
+        ],
+        [
+          "confidence_based",
+          {
+            "analyzer_name": "confidence_based",
+            "avg_time_ms": 685.7274832650243,
+            "min_time_ms": 0.2520830021239817,
+            "max_time_ms": 4059.857209009351,
+            "std_time_ms": 1138.09560346316,
+            "avg_memory_mb": 12.3875,
+            "max_memory_mb": 13.265625,
+            "api_calls_made": 0,
+            "samples_processed": 15,
+            "efficiency_score": 1.4583052661657923,
+            "throughput_per_second": 1.4583052661657923,
+            "cache_disabled": true,
+            "measurement_quality": "VALID"
+          }
+        ],
+        [
+          "smart_hybrid",
+          {
+            "analyzer_name": "smart_hybrid",
+            "avg_time_ms": 696.0231112704301,
+            "min_time_ms": 0.12687500566244125,
+            "max_time_ms": 3071.628375008004,
+            "std_time_ms": 1025.8816118107056,
+            "avg_memory_mb": 7.069791666666666,
+            "max_memory_mb": 10.828125,
+            "api_calls_made": 0,
+            "samples_processed": 15,
+            "efficiency_score": 1.4367339012274032,
+            "throughput_per_second": 1.4367339012274032,
+            "cache_disabled": true,
+            "measurement_quality": "VALID"
+          }
+        ],
+        [
+          "ai_enhanced",
+          {
+            "analyzer_name": "ai_enhanced",
+            "avg_time_ms": 768.432733399095,
+            "min_time_ms": 0.11087500024586916,
+            "max_time_ms": 3095.3674589982256,
+            "std_time_ms": 1116.8907810667417,
+            "avg_memory_mb": 14.5875,
+            "max_memory_mb": 21.90625,
+            "api_calls_made": 0,
+            "samples_processed": 15,
+            "efficiency_score": 1.301350081192647,
+            "throughput_per_second": 1.301350081192647,
+            "cache_disabled": true,
+            "measurement_quality": "VALID"
+          }
+        ],
+        [
+          "meta_learning",
+          {
+            "analyzer_name": "meta_learning",
+            "avg_time_ms": 793.2312778003203,
+            "min_time_ms": 0.3597080067265779,
+            "max_time_ms": 2684.40945900511,
+            "std_time_ms": 1134.7303689071139,
+            "avg_memory_mb": -28.4875,
+            "max_memory_mb": 0.15625,
+            "api_calls_made": 0,
+            "samples_processed": 15,
+            "efficiency_score": 1.260666375603673,
+            "throughput_per_second": 1.260666375603673,
+            "cache_disabled": true,
+            "measurement_quality": "VALID"
+          }
+        ]
+      ],
+      "total_analyzed": 5,
+      "valid_count": 5,
+      "invalid_count": 0
+    }
+  },
+  "final_summary_table": "                                     error\n0  'dict' object has no attribute 'to_csv'"
+}

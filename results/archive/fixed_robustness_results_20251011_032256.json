@@ -1,0 +1,80 @@
+{
+  "timestamp": "2025-10-11 03:22:56",
+  "evaluation_metadata": {
+    "version": "Fixed Robustness Evaluation v1.0",
+    "corrections_applied": [
+      "Validation de variation des prédictions",
+      "Test case sensitivity corrigé",
+      "Configuration ChatGPT si disponible",
+      "Scores réalistes avec pénalités"
+    ],
+    "total_methods_tested": 1,
+    "evaluation_time_seconds": 0.00499725341796875
+  },
+  "method_results": {
+    "loughran_mcdonald": {
+      "method": "loughran_mcdonald",
+      "enhanced_validation": true,
+      "total_texts_tested": 20,
+      "baseline_variation": {
+        "unique_predictions": 3,
+        "total_predictions": 20,
+        "variation_score": 0.15,
+        "distribution": {
+          "positive": 7,
+          "neutral": 7,
+          "negative": 6
+        },
+        "passes_variation_test": false
+      },
+      "synonym_robustness": {
+        "robustness_score": 1.0,
+        "successful_attacks": 0,
+        "total_tests": 20,
+        "attack_success_rate": 0.0
+      },
+      "perturbation_robustness": {
+        "overall_robustness": 0.975,
+        "typo_robustness": 0.95,
+        "case_robustness": 1.0,
+        "typo_attacks": 1,
+        "case_attacks": 0,
+        "typo_total": 20,
+        "case_total": 80,
+        "perturbation_types_tested": [
+          "typo",
+          "case_change"
+        ]
+      },
+      "imbalance_stability": {
+        "overall_stability_score": 0.3363095238095238,
+        "stability_variance": 0.023905738221214407,
+        "worst_case_performance": 0.16666666666666666,
+        "imbalance_ratios_tested": [
+          0.1,
+          0.2,
+          0.3,
+          0.4,
+          0.5,
+          0.6,
+          0.7,
+          0.8,
+          0.9
+        ],
+        "stability_scores_by_ratio": {
+          "0.1": 0.6,
+          "0.2": 0.6,
+          "0.3": 0.3333333333333333,
+          "0.4": 0.375,
+          "0.5": 0.3,
+          "0.6": 0.25,
+          "0.7": 0.21428571428571427,
+          "0.8": 0.1875,
+          "0.9": 0.16666666666666666
+        }
+      },
+      "overall_robustness_score": 0.3897619047619048,
+      "corrected_assessment": "CRITIQUE - Robustesse insuffisante, refonte nécessaire"
+    }
+  }
+}

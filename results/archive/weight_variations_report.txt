@@ -1,0 +1,27 @@
+================================================================================
+RAPPORT COMPARATIF - VARIATIONS DE PONDÉRATION DES CLASSES
+================================================================================
+
+🏆 CLASSEMENT PAR PERFORMANCE:
+--------------------------------------------------
+Rang Analyseur                 Stratégie       Score     
+------------------------------------------------------------
+1    finbert                   uniform         0.920     
+2    hybrid_multi_lexicon_fusion uniform         0.837     
+3    chatgpt                   uniform         0.836     
+4    hybrid_confidence_based   uniform         0.836     
+5    hybrid_ai_enhanced        uniform         0.836     
+6    hybrid_smart_hybrid       uniform         0.735     
+7    hybrid_meta_learning      uniform         0.732     
+8    loughran_mcdonald         uniform         0.548     
+9    harvard_iv4               uniform         0.452     
+
+📊 ANALYSE DES STRATÉGIES:
+------------------------------
+🥇 Meilleur analyseur: finbert
+📈 Meilleur score: 0.920
+🎯 Stratégie recommandée: ('uniform', 9)
+
+📋 DISTRIBUTION DES STRATÉGIES:
+  • uniform: 9 analyseurs (100.0%)
+================================================================================

@@ -1,0 +1,38 @@
+ÉVALUATION ROBUSTESSE COMPLÈTE - 8 MÉTHODES
+======================================================================
+Date: 2025-10-11 03:45:28
+Méthodes évaluées: 8
+• Méthodes de base: 3
+• Stratégies hybrides: 5
+Textes de test: 24
+Temps d'évaluation: 669.1s
+
+CLASSEMENT GLOBAL (TOUTES MÉTHODES):
+--------------------------------------------------
+ 1. 🔗 ai_enhanced               Score: 0.647 | Var: 0.12 | Syn: 1.00
+ 2. 🔗 confidence_based          Score: 0.645 | Var: 0.12 | Syn: 1.00
+ 3. 🔗 multi_lexicon_fusion      Score: 0.617 | Var: 0.12 | Syn: 0.75
+ 4. 📊 loughran_mcdonald         Score: 0.614 | Var: 0.12 | Syn: 1.00
+ 5. 📊 chatgpt                   Score: 0.604 | Var: 0.12 | Syn: 1.00
+ 6. 🔗 meta_learning             Score: 0.593 | Var: 0.12 | Syn: 1.00
+ 7. 🔗 smart_hybrid              Score: 0.536 | Var: 0.12 | Syn: 0.75
+ 8. 📊 harvard_iv4               Score: 0.454 | Var: 0.12 | Syn: 0.50
+
+CLASSEMENT MÉTHODES DE BASE:
+----------------------------------------
+1. loughran_mcdonald    Score: 0.614 - CORRECTE - Robustesse modérée, améliorations possibles
+2. chatgpt              Score: 0.604 - CORRECTE - Robustesse modérée, améliorations possibles
+3. harvard_iv4          Score: 0.454 - FAIBLE - Vulnérabilités significatives détectées
+
+CLASSEMENT STRATÉGIES HYBRIDES:
+----------------------------------------
+1. ai_enhanced          Score: 0.647 | Cohérence: 0.33 - HYBRIDE CORRECTE - Robustesse modérée, améliorations possibles
+2. confidence_based     Score: 0.645 | Cohérence: 0.33 - HYBRIDE CORRECTE - Robustesse modérée, améliorations possibles
+3. multi_lexicon_fusion Score: 0.617 | Cohérence: 1.00 - HYBRIDE CORRECTE - Robustesse modérée, améliorations possibles
+4. meta_learning        Score: 0.593 | Cohérence: 0.00 - HYBRIDE CORRECTE - Robustesse modérée, améliorations possibles
+5. smart_hybrid         Score: 0.536 | Cohérence: 0.00 - HYBRIDE FAIBLE - Vulnérabilités significatives détectées
+
+LÉGENDE:
+📊 = Méthode de base | 🔗 = Stratégie hybride
+Var = Variation des prédictions | Syn = Robustesse aux synonymes
+Cohérence = Gestion des signaux contradictoires (hybrides uniquement)

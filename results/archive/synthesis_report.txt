@@ -1,0 +1,40 @@
+================================================================================
+RAPPORT DE SYNTHÈSE - ANALYSE DE SENTIMENT FINANCIER
+================================================================================
+
+Dataset: 4845 échantillons
+Distribution: {'neutral': 2878, 'positive': 1363, 'negative': 604}
+
+Mode d'exécution: évaluations avancées
+
+PERFORMANCES PAR MÉTHODE:
+----------------------------------------
+LOUGHRAN-MCDONALD:
+  Accuracy: 0.610
+  F1-Score: 0.541
+  Precision: 0.602
+  Recall: 0.610
+
+HARVARD-IV4:
+  Accuracy: 0.544
+  F1-Score: 0.479
+  Precision: 0.464
+  Recall: 0.544
+
+LM-PYSENTIMENT:
+  Accuracy: 0.590
+  F1-Score: 0.489
+  Precision: 0.516
+  Recall: 0.590
+
+CHATGPT:
+  Accuracy: 0.835
+  F1-Score: 0.828
+  Precision: 0.843
+  Recall: 0.835
+
+MÉTHODES HYBRIDES:
+----------------------------------------
+================================================================================
+Rapport généré: 2025-10-14 21:32:51
+================================================================================

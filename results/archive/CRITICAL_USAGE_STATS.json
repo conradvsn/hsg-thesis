@@ -1,0 +1,108 @@
+{
+  "timestamp": "2025-10-14T19:16:41.220462",
+  "total_samples": 969,
+  "strategies_analyzed": 5,
+  "usage_breakdown": {
+    "confidence_based": {
+      "usage_percent": 81.3,
+      "api_calls": 788,
+      "cost_usd": 4.02,
+      "method_breakdown": [
+        {
+          "method": "Confidence Single (Chatgpt)",
+          "samples": 608,
+          "api_calls": 608,
+          "ai_intensity": 100
+        },
+        {
+          "method": "Confidence Hybrid (Chatgpt+Loughran_Mcdonald)",
+          "samples": 267,
+          "api_calls": 133,
+          "ai_intensity": 50
+        },
+        {
+          "method": "Confidence Hybrid (Chatgpt+Harvard)",
+          "samples": 94,
+          "api_calls": 47,
+          "ai_intensity": 50
+        }
+      ]
+    },
+    "ai_enhanced": {
+      "usage_percent": 100.0,
+      "api_calls": 969,
+      "cost_usd": 4.94,
+      "method_breakdown": [
+        {
+          "method": "AI Enhanced (ChatGPT Dominant)",
+          "samples": 969,
+          "api_calls": 969,
+          "ai_intensity": 100
+        }
+      ]
+    },
+    "meta_learning": {
+      "usage_percent": 12.0,
+      "api_calls": 116,
+      "cost_usd": 0.59,
+      "method_breakdown": [
+        {
+          "method": "Weighted Average (Truly Balanced)",
+          "samples": 969,
+          "api_calls": 116,
+          "ai_intensity": 12
+        }
+      ]
+    },
+    "smart_hybrid": {
+      "usage_percent": 23.0,
+      "api_calls": 223,
+      "cost_usd": 1.14,
+      "method_breakdown": [
+        {
+          "method": "Smart Hybrid (Default \u2192 Smart Balance, 28% AI)",
+          "samples": 452,
+          "api_calls": 126,
+          "ai_intensity": 28
+        },
+        {
+          "method": "Smart Hybrid (Medium Financial \u2192 Lexicon with AI, 30% AI)",
+          "samples": 138,
+          "api_calls": 41,
+          "ai_intensity": 30
+        },
+        {
+          "method": "Smart Hybrid (Financial Simple \u2192 Lexicon Priority, 20% AI)",
+          "samples": 197,
+          "api_calls": 39,
+          "ai_intensity": 20
+        },
+        {
+          "method": "Smart Hybrid (Financial Complex \u2192 Balanced, 35% AI)",
+          "samples": 32,
+          "api_calls": 11,
+          "ai_intensity": 35
+        },
+        {
+          "method": "Smart Hybrid (Complex Non-Financial \u2192 AI Moderate, 55% AI)",
+          "samples": 11,
+          "api_calls": 6,
+          "ai_intensity": 55
+        }
+      ]
+    },
+    "multi_lexicon_fusion": {
+      "usage_percent": 6.4,
+      "api_calls": 62,
+      "cost_usd": 0.32,
+      "method_breakdown": [
+        {
+          "method": "Financial Pattern Override",
+          "samples": 969,
+          "api_calls": 62,
+          "ai_intensity": 6.5
+        }
+      ]
+    }
+  }
+}

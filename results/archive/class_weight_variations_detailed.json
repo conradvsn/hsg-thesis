@@ -1,0 +1,628 @@
+{
+  "methodology": {
+    "titre": "Méthodologie des Variations de Pondération de Classes",
+    "description": "\n        Cette analyse teste différentes stratégies de pondération des classes pour chaque analyseur\n        afin d'optimiser les performances sur des données déséquilibrées.\n        ",
+    "strategies_testees": {
+      "uniform": {
+        "description": "Pondération uniforme (1.0 pour toutes les classes)",
+        "formule": "neutral=1.0, positive=1.0, negative=1.0"
+      },
+      "balanced": {
+        "description": "Pondération équilibrée inversement proportionnelle aux fréquences",
+        "formule": "w_i = n_samples / (n_classes * n_samples_i)"
+      },
+      "inverse_frequency": {
+        "description": "Pondération inversement proportionnelle aux fréquences",
+        "formule": "w_i = 1 / freq_i"
+      },
+      "minority_focused": {
+        "description": "Pondération focalisée sur les classes minoritaires",
+        "formule": "Amplification des classes sous-représentées"
+      },
+      "sentiment_focused": {
+        "description": "Pondération axée sur les sentiments positifs/négatifs",
+        "formule": "Réduction du poids de la classe neutre"
+      },
+      "custom_financial": {
+        "description": "Pondération personnalisée pour le contexte financier",
+        "formule": "Optimisation spécifique au domaine financier"
+      }
+    },
+    "strategies_binaires": {
+      "binary_vs_neutral": {
+        "description": "Classification binaire: sentiment vs neutre",
+        "approche": "Regroupe positive+negative vs neutral"
+      },
+      "sentiment_strength": {
+        "description": "Classification binaire: positive vs negative",
+        "approche": "Exclut la classe neutre, focus sur polarité"
+      },
+      "financial_relevance": {
+        "description": "Classification binaire basée sur la pertinence financière",
+        "approche": "Pertinent vs non-pertinent financièrement"
+      }
+    },
+    "metriques_evaluation": [
+      "F1-Score macro (principale métrique)",
+      "Précision par classe",
+      "Rappel par classe",
+      "Exactitude globale"
+    ],
+    "processus": [
+      "1. Test de 6 stratégies de pondération par analyseur",
+      "2. Évaluation sur échantillon test de 100 instances",
+      "3. Calcul des métriques de performance",
+      "4. Sélection de la meilleure stratégie par F1-Score",
+      "5. Test supplémentaire de stratégies binaires",
+      "6. Analyse de l'impact de la suppression de classe neutre"
+    ]
+  },
+  "results": {
+    "loughran_mcdonald": {
+      "ponderation": {
+        "meilleure_strategie": "uniform",
+        "meilleur_score": 0.5481,
+        "tous_les_scores": {
+          "uniform": 0.5480677655677656,
+          "balanced": 0.5480677655677656,
+          "inverse_frequency": 0.5480677655677656,
+          "minority_focused": 0.5480677655677656,
+          "sentiment_focused": 0.5480677655677656,
+          "custom_financial": 0.5480677655677656
+        },
+        "classement": [
+          [
+            "uniform",
+            0.5480677655677656
+          ],
+          [
+            "balanced",
+            0.5480677655677656
+          ],
+          [
+            "inverse_frequency",
+            0.5480677655677656
+          ],
+          [
+            "minority_focused",
+            0.5480677655677656
+          ],
+          [
+            "sentiment_focused",
+            0.5480677655677656
+          ],
+          [
+            "custom_financial",
+            0.5480677655677656
+          ]
+        ]
+      },
+      "binaire": {
+        "meilleure_strategie_binaire": "binary_vs_neutral",
+        "meilleur_score_binaire": 0.5543,
+        "scores_strategies": {
+          "binary_vs_neutral": {
+            "avg_f1_score": 0.5542857142857143,
+            "std_f1_score": 0.0,
+            "analyzer_count": 1
+          },
+          "sentiment_strength": {
+            "avg_f1_score": 0.3903225806451613,
+            "std_f1_score": 0.0,
+            "analyzer_count": 1
+          },
+          "financial_relevance": {
+            "avg_f1_score": 0.418508002065049,
+            "std_f1_score": 0.0,
+            "analyzer_count": 1
+          }
+        }
+      },
+      "impact_neutre": {
+        "f1_score_binaire": 0.6814,
+        "reduction_donnees": 0.55,
+        "score_compromis": 0.3066,
+        "recommandation": "NON RECOMMANDÉ"
+      }
+    },
+    "harvard_iv4": {
+      "ponderation": {
+        "meilleure_strategie": "uniform",
+        "meilleur_score": 0.4525,
+        "tous_les_scores": {
+          "uniform": 0.45248435544430543,
+          "balanced": 0.45248435544430543,
+          "inverse_frequency": 0.45248435544430543,
+          "minority_focused": 0.45248435544430543,
+          "sentiment_focused": 0.45248435544430543,
+          "custom_financial": 0.45248435544430543
+        },
+        "classement": [
+          [
+            "uniform",
+            0.45248435544430543
+          ],
+          [
+            "balanced",
+            0.45248435544430543
+          ],
+          [
+            "inverse_frequency",
+            0.45248435544430543
+          ],
+          [
+            "minority_focused",
+            0.45248435544430543
+          ],
+          [
+            "sentiment_focused",
+            0.45248435544430543
+          ],
+          [
+            "custom_financial",
+            0.45248435544430543
+          ]
+        ]
+      },
+      "binaire": {
+        "meilleure_strategie_binaire": "binary_vs_neutral",
+        "meilleur_score_binaire": 0.5127,
+        "scores_strategies": {
+          "binary_vs_neutral": {
+            "avg_f1_score": 0.5126838235294118,
+            "std_f1_score": 0.0,
+            "analyzer_count": 1
+          },
+          "sentiment_strength": {
+            "avg_f1_score": 0.3903225806451613,
+            "std_f1_score": 0.0,
+            "analyzer_count": 1
+          },
+          "financial_relevance": {
+            "avg_f1_score": 0.3884488448844885,
+            "std_f1_score": 0.0,
+            "analyzer_count": 1
+          }
+        }
+      },
+      "impact_neutre": {
+        "f1_score_binaire": 0.5544,
+        "reduction_donnees": 0.55,
+        "score_compromis": 0.2495,
+        "recommandation": "NON RECOMMANDÉ"
+      }
+    },
+    "finbert": {
+      "ponderation": {
+        "meilleure_strategie": "uniform",
+        "meilleur_score": 0.9203,
+        "tous_les_scores": {
+          "uniform": 0.920341193690031,
+          "balanced": 0.920341193690031,
+          "inverse_frequency": 0.920341193690031,
+          "minority_focused": 0.920341193690031,
+          "sentiment_focused": 0.920341193690031,
+          "custom_financial": 0.920341193690031
+        },
+        "classement": [
+          [
+            "uniform",
+            0.920341193690031
+          ],
+          [
+            "balanced",
+            0.920341193690031
+          ],
+          [
+            "inverse_frequency",
+            0.920341193690031
+          ],
+          [
+            "minority_focused",
+            0.920341193690031
+          ],
+          [
+            "sentiment_focused",
+            0.920341193690031
+          ],
+          [
+            "custom_financial",
+            0.920341193690031
+          ]
+        ]
+      },
+      "binaire": {
+        "meilleure_strategie_binaire": "binary_vs_neutral",
+        "meilleur_score_binaire": 0.9251,
+        "scores_strategies": {
+          "binary_vs_neutral": {
+            "avg_f1_score": 0.9251414204902576,
+            "std_f1_score": 0.0,
+            "analyzer_count": 1
+          },
+          "sentiment_strength": {
+            "avg_f1_score": 0.9100816614578082,
+            "std_f1_score": 0.0,
+            "analyzer_count": 1
+          },
+          "financial_relevance": {
+            "avg_f1_score": 0.9194933069576898,
+            "std_f1_score": 0.0,
+            "analyzer_count": 1
+          }
+        }
+      },
+      "impact_neutre": {
+        "f1_score_binaire": 0.9888,
+        "reduction_donnees": 0.55,
+        "score_compromis": 0.445,
+        "recommandation": "RECOMMANDÉ"
+      }
+    },
+    "chatgpt": {
+      "ponderation": {
+        "meilleure_strategie": "uniform",
+        "meilleur_score": 0.836,
+        "tous_les_scores": {
+          "uniform": 0.8360189516365988,
+          "balanced": 0.8360189516365988,
+          "inverse_frequency": 0.8360189516365988,
+          "minority_focused": 0.8360189516365988,
+          "sentiment_focused": 0.8360189516365988,
+          "custom_financial": 0.8360189516365988
+        },
+        "classement": [
+          [
+            "uniform",
+            0.8360189516365988
+          ],
+          [
+            "balanced",
+            0.8360189516365988
+          ],
+          [
+            "inverse_frequency",
+            0.8360189516365988
+          ],
+          [
+            "minority_focused",
+            0.8360189516365988
+          ],
+          [
+            "sentiment_focused",
+            0.8360189516365988
+          ],
+          [
+            "custom_financial",
+            0.8360189516365988
+          ]
+        ]
+      },
+      "binaire": {
+        "meilleure_strategie_binaire": "binary_vs_neutral",
+        "meilleur_score_binaire": 0.8372,
+        "scores_strategies": {
+          "binary_vs_neutral": {
+            "avg_f1_score": 0.8371615312791784,
+            "std_f1_score": 0.0,
+            "analyzer_count": 1
+          },
+          "sentiment_strength": {
+            "avg_f1_score": 0.8371615312791784,
+            "std_f1_score": 0.0,
+            "analyzer_count": 1
+          },
+          "financial_relevance": {
+            "avg_f1_score": 0.8360189516365988,
+            "std_f1_score": 0.0,
+            "analyzer_count": 1
+          }
+        }
+      },
+      "impact_neutre": {
+        "f1_score_binaire": 0.9545,
+        "reduction_donnees": 0.55,
+        "score_compromis": 0.4295,
+        "recommandation": "RECOMMANDÉ"
+      }
+    },
+    "hybrid_confidence_based": {
+      "ponderation": {
+        "meilleure_strategie": "uniform",
+        "meilleur_score": 0.836,
+        "tous_les_scores": {
+          "uniform": 0.8360189516365988,
+          "balanced": 0.8360189516365988,
+          "inverse_frequency": 0.8360189516365988,
+          "minority_focused": 0.8360189516365988,
+          "sentiment_focused": 0.8360189516365988,
+          "custom_financial": 0.8360189516365988
+        },
+        "classement": [
+          [
+            "uniform",
+            0.8360189516365988
+          ],
+          [
+            "balanced",
+            0.8360189516365988
+          ],
+          [
+            "inverse_frequency",
+            0.8360189516365988
+          ],
+          [
+            "minority_focused",
+            0.8360189516365988
+          ],
+          [
+            "sentiment_focused",
+            0.8360189516365988
+          ],
+          [
+            "custom_financial",
+            0.8360189516365988
+          ]
+        ]
+      },
+      "binaire": {
+        "meilleure_strategie_binaire": "binary_vs_neutral",
+        "meilleur_score_binaire": 0.8372,
+        "scores_strategies": {
+          "binary_vs_neutral": {
+            "avg_f1_score": 0.8371615312791784,
+            "std_f1_score": 0.0,
+            "analyzer_count": 1
+          },
+          "sentiment_strength": {
+            "avg_f1_score": 0.8371615312791784,
+            "std_f1_score": 0.0,
+            "analyzer_count": 1
+          },
+          "financial_relevance": {
+            "avg_f1_score": 0.8360189516365988,
+            "std_f1_score": 0.0,
+            "analyzer_count": 1
+          }
+        }
+      },
+      "impact_neutre": {
+        "f1_score_binaire": 0.9545,
+        "reduction_donnees": 0.55,
+        "score_compromis": 0.4295,
+        "recommandation": "RECOMMANDÉ"
+      }
+    },
+    "hybrid_ai_enhanced": {
+      "ponderation": {
+        "meilleure_strategie": "uniform",
+        "meilleur_score": 0.836,
+        "tous_les_scores": {
+          "uniform": 0.8360189516365988,
+          "balanced": 0.8360189516365988,
+          "inverse_frequency": 0.8360189516365988,
+          "minority_focused": 0.8360189516365988,
+          "sentiment_focused": 0.8360189516365988,
+          "custom_financial": 0.8360189516365988
+        },
+        "classement": [
+          [
+            "uniform",
+            0.8360189516365988
+          ],
+          [
+            "balanced",
+            0.8360189516365988
+          ],
+          [
+            "inverse_frequency",
+            0.8360189516365988
+          ],
+          [
+            "minority_focused",
+            0.8360189516365988
+          ],
+          [
+            "sentiment_focused",
+            0.8360189516365988
+          ],
+          [
+            "custom_financial",
+            0.8360189516365988
+          ]
+        ]
+      },
+      "binaire": {
+        "meilleure_strategie_binaire": "binary_vs_neutral",
+        "meilleur_score_binaire": 0.8372,
+        "scores_strategies": {
+          "binary_vs_neutral": {
+            "avg_f1_score": 0.8371615312791784,
+            "std_f1_score": 0.0,
+            "analyzer_count": 1
+          },
+          "sentiment_strength": {
+            "avg_f1_score": 0.8371615312791784,
+            "std_f1_score": 0.0,
+            "analyzer_count": 1
+          },
+          "financial_relevance": {
+            "avg_f1_score": 0.8360189516365988,
+            "std_f1_score": 0.0,
+            "analyzer_count": 1
+          }
+        }
+      },
+      "impact_neutre": {
+        "f1_score_binaire": 0.9545,
+        "reduction_donnees": 0.55,
+        "score_compromis": 0.4295,
+        "recommandation": "RECOMMANDÉ"
+      }
+    },
+    "hybrid_meta_learning": {
+      "ponderation": {
+        "meilleure_strategie": "uniform",
+        "meilleur_score": 0.7315,
+        "tous_les_scores": {
+          "uniform": 0.7315040650406505,
+          "balanced": 0.7315040650406505,
+          "inverse_frequency": 0.7315040650406505,
+          "minority_focused": 0.7315040650406505,
+          "sentiment_focused": 0.7315040650406505,
+          "custom_financial": 0.7315040650406505
+        },
+        "classement": [
+          [
+            "uniform",
+            0.7315040650406505
+          ],
+          [
+            "balanced",
+            0.7315040650406505
+          ],
+          [
+            "inverse_frequency",
+            0.7315040650406505
+          ],
+          [
+            "minority_focused",
+            0.7315040650406505
+          ],
+          [
+            "sentiment_focused",
+            0.7315040650406505
+          ],
+          [
+            "custom_financial",
+            0.7315040650406505
+          ]
+        ]
+      },
+      "binaire": {
+        "meilleure_strategie_binaire": "binary_vs_neutral",
+        "meilleur_score_binaire": 0.7455,
+        "scores_strategies": {
+          "binary_vs_neutral": {
+            "avg_f1_score": 0.7454784240150094,
+            "std_f1_score": 0.0,
+            "analyzer_count": 1
+          },
+          "sentiment_strength": {
+            "avg_f1_score": 0.3903225806451613,
+            "std_f1_score": 0.0,
+            "analyzer_count": 1
+          },
+          "financial_relevance": {
+            "avg_f1_score": 0.49611191335740074,
+            "std_f1_score": 0.0,
+            "analyzer_count": 1
+          }
+        }
+      },
+      "impact_neutre": {
+        "f1_score_binaire": 0.9317,
+        "reduction_donnees": 0.55,
+        "score_compromis": 0.4193,
+        "recommandation": "RECOMMANDÉ"
+      }
+    },
+    "hybrid_smart_hybrid": {
+      "ponderation": {
+        "meilleure_strategie": "uniform",
+        "meilleur_score": 0.7349,
+        "tous_les_scores": {
+          "uniform": 0.7349200699189576,
+          "balanced": 0.7349200699189576,
+          "inverse_frequency": 0.7349200699189576,
+          "minority_focused": 0.7349200699189576,
+          "sentiment_focused": 0.7349200699189576,
+          "custom_financial": 0.7349200699189576
+        },
+        "classement": [
+          [
+            "uniform",
+            0.7349200699189576
+          ],
+          [
+            "balanced",
+            0.7349200699189576
+          ],
+          [
+            "inverse_frequency",
+            0.7349200699189576
+          ],
+          [
+            "minority_focused",
+            0.7349200699189576
+          ],
+          [
+            "sentiment_focused",
+            0.7349200699189576
+          ],
+          [
+            "custom_financial",
+            0.7349200699189576
+          ]
+        ]
+      },
+      "binaire": {
+        "meilleure_strategie_binaire": "binary_vs_neutral",
+        "meilleur_score_binaire": 0.7353,
+        "scores_strategies": {
+          "binary_vs_neutral": {
+            "avg_f1_score": 0.7353379510389837,
+            "std_f1_score": 0.0,
+            "analyzer_count": 1
+          },
+          "sentiment_strength": {
+            "avg_f1_score": 0.5929912737812587,
+            "std_f1_score": 0.0,
+            "analyzer_count": 1
+          },
+          "financial_relevance": {
+            "avg_f1_score": 0.6106647776809067,
+            "std_f1_score": 0.0,
+            "analyzer_count": 1
+          }
+        }
+      },
+      "impact_neutre": {
+        "f1_score_binaire": 0.9661,
+        "reduction_donnees": 0.55,
+        "score_compromis": 0.4347,
+        "recommandation": "RECOMMANDÉ"
+      }
+    }
+  },
+  "patterns": {
+    "strategies_dominantes": {
+      "ponderation": [
+        [
+          "uniform",
+          8
+        ]
+      ],
+      "binaire": [
+        [
+          "binary_vs_neutral",
+          8
+        ]
+      ]
+    },
+    "performance_moyenne": {
+      "ponderation": {
+        "moyenne": 0.7369,
+        "min": 0.4525,
+        "max": 0.9203
+      },
+      "binaire": {
+        "moyenne": 0.7481,
+        "min": 0.5127,
+        "max": 0.9251
+      }
+    },
+    "impact_suppression_neutre": {},
+    "recommendations": []
+  }
+}

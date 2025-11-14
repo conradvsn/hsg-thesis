@@ -1,0 +1,40 @@
+================================================================================
+RÉSUMÉ EXÉCUTIF - ANALYSE DÉSÉQUILIBRE DES CLASSES
+Analyse de Sentiment Financier avec Techniques de Rééquilibrage
+================================================================================
+
+📅 Analyse réalisée le: 2025-10-14
+📊 Dataset: 3876 train, 969 test
+
+📈 CARACTÉRISTIQUES DU DÉSÉQUILIBRE:
+• Ratio de déséquilibre: 4.8:1
+• Classe majoritaire: neutral
+• Classe minoritaire: negative
+• Sévérité: MODÉRÉ
+• Priorité d'intervention: ÉLEVÉE
+
+🏆 TECHNIQUES LES PLUS PERFORMANTES:
+
+Basé sur F1-weighted avec tests de significativité:LIMITATIONS ET CONSIDÉRATIONS TECHNIQUES:
+==================================================
+• BorderlineSMOTE-2 exclu pour incompatibilité dimensionnelle
+• Problème spécifique aux données textuelles haute dimension (>1000 features)
+• Impact: Aucun sur la validité (BorderlineSMOTE-1 représentatif)
+• Couverture finale: 11/12 techniques prévues (91.7%)
+
+1. adasyn: F1=0.747
+2. smote_borderline1: F1=0.745
+3. random_oversample: F1=0.742
+
+💡 RECOMMANDATIONS PRINCIPALES:
+• Techniques de rééquilibrage recommandées (SMOTE/pondération)
+• Validation croisée répétée pour évaluation robuste
+• Tests statistiques obligatoires pour significativité
+
+📊 CONTRIBUTIONS ACADÉMIQUES:
+• Framework d'évaluation rigoureux pour données financières
+• Analyse de qualité des données synthétiques
+• Tests statistiques avec corrections multiples
+• Métriques spécialisées pour déséquilibre en NLP financier
+
+================================================================================

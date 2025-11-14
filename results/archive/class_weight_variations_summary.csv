@@ -1,0 +1,9 @@
+Analyseur,Meilleure_Pondération,Score_F1_Pondération,Meilleure_Stratégie_Binaire,Score_F1_Binaire,F1_Sans_Neutre,Réduction_Données,Recommandation_Neutre
+Loughran Mcdonald,uniform,0.5481,binary_vs_neutral,0.5543,0.6814,0.55%,NON RECOMMANDÉ
+Harvard Iv4,uniform,0.4525,binary_vs_neutral,0.5127,0.5544,0.55%,NON RECOMMANDÉ
+Finbert,uniform,0.9203,binary_vs_neutral,0.9251,0.9888,0.55%,RECOMMANDÉ
+Chatgpt,uniform,0.836,binary_vs_neutral,0.8372,0.9545,0.55%,RECOMMANDÉ
+Hybrid Confidence Based,uniform,0.836,binary_vs_neutral,0.8372,0.9545,0.55%,RECOMMANDÉ
+Hybrid Ai Enhanced,uniform,0.836,binary_vs_neutral,0.8372,0.9545,0.55%,RECOMMANDÉ
+Hybrid Meta Learning,uniform,0.7315,binary_vs_neutral,0.7455,0.9317,0.55%,RECOMMANDÉ
+Hybrid Smart Hybrid,uniform,0.7349,binary_vs_neutral,0.7353,0.9661,0.55%,RECOMMANDÉ

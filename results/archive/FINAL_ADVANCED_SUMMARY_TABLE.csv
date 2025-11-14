@@ -1,0 +1,6 @@
+Analyzer_Name,Category,Explainability_Num_Explanations,Explainability_Success_Rate,SSL_Final_F1,SSL_Improvement,SSL_Iterations,SSL_Convergence,Robustness_Overall_Score,Robustness_Adversarial,Robustness_Noise_Tolerance,Robustness_Consistency,Robustness_Assessment,Performance_Avg_Time_ms,Performance_Min_Time_ms,Performance_Max_Time_ms,Performance_Std_Time_ms,Performance_Memory_MB,Performance_API_Calls,Performance_Efficiency_Score,Performance_Throughput_Per_Sec,Decision_Total_Decisions,Decision_ChatGPT_Usage_Pct,Decision_Cost_Reduction_Pct
+confidence_based,Hybrid,20,1.0,0,0,0,False,0.8585311883650152,0,0,0,BONNE - Robustesse satisfaisante,0,0,0,0,0,0,0,0,969,100.0,0.0
+ai_enhanced,Hybrid,20,1.0,0,0,0,False,0.9226300516077268,0,0,0,EXCELLENTE - Très robuste aux perturbations,0,0,0,0,0,0,0,0,969,100.0,0.0
+meta_learning,Hybrid,20,1.0,0,0,0,False,0.8925615300215254,0,0,0,BONNE - Robustesse satisfaisante,0,0,0,0,0,0,0,0,969,70.58823529411765,29.411764705882348
+smart_hybrid,Hybrid,20,1.0,0,0,0,False,0.8636310163075608,0,0,0,BONNE - Robustesse satisfaisante,0,0,0,0,0,0,0,0,969,100.0,0.0
+multi_lexicon_fusion,Hybrid,20,1.0,0,0,0,False,0.9287525250885541,0,0,0,EXCELLENTE - Très robuste aux perturbations,0,0,0,0,0,0,0,0,969,0.0,100.0

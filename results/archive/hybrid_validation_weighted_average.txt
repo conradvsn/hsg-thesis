@@ -1,0 +1,22 @@
+================================================================================
+VALIDATION ACADÉMIQUE - WEIGHTED_AVERAGE
+================================================================================
+🎯 Verdict: PROBLEMATIC
+🤖 Hybridation intelligente: NON
+📊 Score d'intelligence: 0.10/1.0
+
+📊 RÉPARTITION DES DÉCISIONS:
+--------------------------------------------------
+  Weighted Average (Chatgpt):  92.8% (899) ██████████████████████████████████████████████ [Acc: 0.74]
+  Weighted Average (Loughran-Mcdonald):   7.2% ( 70) ███ [Acc: 0.73]
+
+⚠️ POINTS D'ATTENTION:
+  • Domination excessive de Weighted Average (Chatgpt): 92.8%
+  • Diversité limitée: seulement 2 méthodes principales
+  • Sélection contextuelle à améliorer (0.37)
+
+🎓 CONCLUSION ACADÉMIQUE:
+--------------------------------------------------
+❌ Hybridation PROBLÉMATIQUE - Révision majeure requise
+🚨 Approche actuelle ne démontre pas suffisamment l'innovation hybride
+================================================================================

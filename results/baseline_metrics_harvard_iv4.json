@@ -1,0 +1,49 @@
+{
+  "sample_size": 969,
+  "metrics": {
+    "accuracy": 0.5510835913312694,
+    "precision": 0.4694602280387984,
+    "recall": 0.5510835913312694,
+    "f1_score": 0.4800684860021285
+  },
+  "avg_confidence": 0.019412176902659707,
+  "latency_ms": 0.01882850409940008,
+  "prediction_distribution": {
+    "neutral": 822,
+    "positive": 118,
+    "negative": 29
+  },
+  "report": {
+    "negative": {
+      "precision": 0.27586206896551724,
+      "recall": 0.06611570247933884,
+      "f1-score": 0.10666666666666667,
+      "support": 121.0
+    },
+    "neutral": {
+      "precision": 0.5997566909975669,
+      "recall": 0.8559027777777778,
+      "f1-score": 0.7052932761087267,
+      "support": 576.0
+    },
+    "positive": {
+      "precision": 0.2796610169491525,
+      "recall": 0.1213235294117647,
+      "f1-score": 0.16923076923076924,
+      "support": 272.0
+    },
+    "accuracy": 0.5510835913312694,
+    "macro avg": {
+      "precision": 0.3850932589707456,
+      "recall": 0.3477806698896271,
+      "f1-score": 0.3270635706687209,
+      "support": 969.0
+    },
+    "weighted avg": {
+      "precision": 0.4694602280387984,
+      "recall": 0.5510835913312694,
+      "f1-score": 0.4800684860021285,
+      "support": 969.0
+    }
+  }
+}

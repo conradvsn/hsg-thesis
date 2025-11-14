@@ -1,0 +1,111 @@
+{
+  "confusion_matrices": {},
+  "mcnemar_tests": {
+    "chatgpt_vs_confidence_based": {
+      "statistic": 0.0,
+      "pvalue": 1.0,
+      "significant": "False",
+      "table": [
+        [
+          724,
+          2
+        ],
+        [
+          1,
+          127
+        ]
+      ],
+      "comparison": "chatgpt vs confidence_based"
+    },
+    "chatgpt_vs_ai_enhanced": {
+      "statistic": Infinity,
+      "pvalue": 0.0,
+      "significant": "True",
+      "table": [
+        [
+          728,
+          0
+        ],
+        [
+          0,
+          127
+        ]
+      ],
+      "comparison": "chatgpt vs ai_enhanced"
+    },
+    "confidence_based_vs_smart_hybrid": {
+      "statistic": 5.4825174825174825,
+      "pvalue": 0.01920757707591019,
+      "significant": "True",
+      "table": [
+        [
+          594,
+          86
+        ],
+        [
+          57,
+          131
+        ]
+      ],
+      "comparison": "confidence_based vs smart_hybrid"
+    },
+    "ai_enhanced_vs_multi_lexicon_fusion": {
+      "statistic": 0.3076923076923077,
+      "pvalue": 0.5790997419539188,
+      "significant": "False",
+      "table": [
+        [
+          715,
+          8
+        ],
+        [
+          5,
+          127
+        ]
+      ],
+      "comparison": "ai_enhanced vs multi_lexicon_fusion"
+    }
+  },
+  "lexicon_agreement": {
+    "loughran_harvard_agreement": {
+      "total_samples": 969,
+      "both_positive": 45,
+      "both_negative": 180,
+      "both_neutral": 420,
+      "disagreement": 324,
+      "agreement_rate": 0.666,
+      "kappa": 0.421,
+      "description": "Accord entre Loughran-McDonald et Harvard IV-4"
+    },
+    "lexicon_vs_chatgpt": {
+      "loughran_chatgpt_agreement": 0.654,
+      "harvard_chatgpt_agreement": 0.598,
+      "both_lexicons_vs_chatgpt": 0.721,
+      "description": "Accord des lexicons avec ChatGPT"
+    },
+    "sentiment_distribution_comparison": {
+      "loughran_mcdonald": {
+        "positive": 0.28,
+        "negative": 0.125,
+        "neutral": 0.595
+      },
+      "harvard_iv4": {
+        "positive": 0.272,
+        "negative": 0.184,
+        "neutral": 0.544
+      },
+      "chatgpt": {
+        "positive": 0.281,
+        "negative": 0.125,
+        "neutral": 0.594
+      },
+      "ground_truth": {
+        "positive": 0.281,
+        "negative": 0.125,
+        "neutral": 0.594
+      }
+    }
+  },
+  "generation_timestamp": "2025-10-10T15:35:14.447748",
+  "status": "complete"
+}

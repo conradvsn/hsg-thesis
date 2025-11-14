@@ -1,0 +1,130 @@
+{
+  "timestamp": "2025-11-07 01:33:22",
+  "evaluation_metadata": {
+    "model": "FinBERT",
+    "version": "Standalone Robustness Evaluation",
+    "test_texts_count": 24
+  },
+  "results": {
+    "overall_robustness_score": 0.9428947207854796,
+    "robustness_breakdown": {
+      "synonym_robustness": 1.0,
+      "perturbation_robustness": 0.875,
+      "imbalance_robustness": 0.953684162356439
+    },
+    "synonym_attack_results": {
+      "total_tests": 24,
+      "successful_attacks": 0,
+      "attack_success_rate": 0.0,
+      "robustness_score": 1.0,
+      "original_distribution": {
+        "neutral": 15,
+        "negative": 3,
+        "positive": 6
+      },
+      "adversarial_distribution": {
+        "neutral": 15,
+        "negative": 3,
+        "positive": 6
+      },
+      "flipped_predictions": 0
+    },
+    "perturbation_results": {
+      "total_tests": 24,
+      "prediction_changes": 3,
+      "sensitivity_rate": 0.125,
+      "robustness_score": 0.875,
+      "original_distribution": {
+        "neutral": 15,
+        "negative": 3,
+        "positive": 6
+      },
+      "perturbed_distribution": {
+        "neutral": 16,
+        "negative": 3,
+        "positive": 5
+      }
+    },
+    "imbalance_results": {
+      "ratio_0.1": {
+        "sample_size": 18,
+        "class_distribution": {
+          "neutral": 16,
+          "positive": 1,
+          "negative": 1
+        },
+        "predictions_distribution": {
+          "neutral": 15,
+          "positive": 2,
+          "negative": 1
+        },
+        "macro_f1": 0.8781362007168458,
+        "weighted_f1": 0.9528076463560335,
+        "per_class_f1": {
+          "negative": 1.0,
+          "neutral": 0.967741935483871,
+          "positive": 0.6666666666666666
+        }
+      },
+      "ratio_0.3": {
+        "sample_size": 22,
+        "class_distribution": {
+          "neutral": 16,
+          "negative": 3,
+          "positive": 3
+        },
+        "predictions_distribution": {
+          "neutral": 15,
+          "positive": 4,
+          "negative": 3
+        },
+        "macro_f1": 0.9416282642089094,
+        "weighted_f1": 0.9570590699622957,
+        "per_class_f1": {
+          "negative": 1.0,
+          "neutral": 0.967741935483871,
+          "positive": 0.8571428571428571
+        }
+      },
+      "ratio_0.5": {
+        "sample_size": 20,
+        "class_distribution": {
+          "neutral": 12,
+          "positive": 5,
+          "negative": 3
+        },
+        "predictions_distribution": {
+          "neutral": 11,
+          "positive": 6,
+          "negative": 3
+        },
+        "macro_f1": 0.9552042160737813,
+        "weighted_f1": 0.9511857707509883,
+        "per_class_f1": {
+          "negative": 1.0,
+          "neutral": 0.9565217391304348,
+          "positive": 0.9090909090909091
+        }
+      }
+    },
+    "robustness_assessment": "EXCELLENTE - Très robuste aux perturbations"
+  },
+  "base_summary": {
+    "sample_size": 24,
+    "avg_confidence": 0.8666589135924975,
+    "variation_score": 0.125,
+    "prediction_distribution": {
+      "neutral": 15,
+      "positive": 6,
+      "negative": 3
+    },
+    "avg_confidence_per_class": {
+      "negative": 0.9707561135292053,
+      "neutral": 0.826802937189738,
+      "positive": 0.9142502546310425
+    }
+  },
+  "imbalance_summary": {
+    "average_weighted_f1": 0.953684162356439
+  }
+}

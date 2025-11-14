@@ -1,0 +1,25 @@
+================================================================================
+RAPPORT COMPARATIF - APPRENTISSAGE SEMI-SUPERVISÉ
+================================================================================
+
+🏆 CLASSEMENT PAR AMÉLIORATION:
+----------------------------------------------------------------------
+Rang Analyseur            Baseline   Final      Amélioration Pseudo-labels
+----------------------------------------------------------------------
+1    hybrid_smart_hybrid  0.694      0.736            +0.042 23          
+2    finbert              0.901      0.942            +0.041 178         
+3    hybrid_ai_enhanced   0.830      0.863            +0.034 195         
+4    hybrid_multi_lexicon_fusion 0.808      0.842            +0.033 200         
+5    chatgpt              0.830      0.863            +0.033 200         
+6    hybrid_confidence_based 0.822      0.854            +0.032 200         
+7    loughran_mcdonald    0.519      0.519            +0.000 0           
+8    harvard_iv4          0.484      0.484            +0.000 0           
+9    hybrid_meta_learning 0.689      0.689            +0.000 0           
+
+📊 STATISTIQUES GLOBALES:
+------------------------------
+📈 Amélioration moyenne: +0.024
+✅ Analyseurs avec amélioration: 6/9
+🎯 Taux de succès: 66.7%
+
+================================================================================

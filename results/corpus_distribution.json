@@ -1,0 +1,41 @@
+{
+  "train": {
+    "total": 3876,
+    "counts": {
+      "neutral": 2302,
+      "positive": 1091,
+      "negative": 483
+    },
+    "percentages": {
+      "neutral": 59.39,
+      "positive": 28.15,
+      "negative": 12.46
+    }
+  },
+  "test": {
+    "total": 969,
+    "counts": {
+      "neutral": 576,
+      "positive": 272,
+      "negative": 121
+    },
+    "percentages": {
+      "neutral": 59.44,
+      "positive": 28.07,
+      "negative": 12.49
+    }
+  },
+  "combined": {
+    "total": 4845,
+    "counts": {
+      "neutral": 2878,
+      "positive": 1363,
+      "negative": 604
+    },
+    "percentages": {
+      "neutral": 59.4,
+      "positive": 28.13,
+      "negative": 12.47
+    }
+  }
+}

@@ -1,0 +1,939 @@
+{
+  "timestamp": "2025-10-11 03:45:28",
+  "evaluation_metadata": {
+    "version": "Complete 8-Methods Robustness Evaluation v1.0",
+    "total_methods_evaluated": 8,
+    "base_methods_count": 3,
+    "hybrid_methods_count": 5,
+    "evaluation_time_seconds": 669.1383390426636,
+    "test_texts_count": 24
+  },
+  "method_results": {
+    "loughran_mcdonald": {
+      "method": "loughran_mcdonald",
+      "is_hybrid": false,
+      "comprehensive_evaluation": true,
+      "prediction_variation": {
+        "unique_predictions": 3,
+        "total_predictions": 24,
+        "variation_score": 0.125,
+        "distribution": {
+          "positive": 8,
+          "neutral": 8,
+          "negative": 8
+        },
+        "avg_confidence": 0.10856227106227105,
+        "confidence_std": 0.10491687344157934,
+        "avg_processing_time": 8.285045623779297e-06,
+        "is_diverse": false
+      },
+      "synonym_robustness": {
+        "robustness_score": 1.0,
+        "successful_attacks": 0,
+        "total_tests": 3,
+        "attack_success_rate": 0.0,
+        "attack_details": []
+      },
+      "perturbation_robustness": {
+        "overall_perturbation_robustness": 1.0,
+        "by_perturbation_type": {
+          "typos": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 21
+          },
+          "case_upper": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "case_lower": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "case_title": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "case_random": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "punctuation": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 11
+          }
+        },
+        "total_perturbation_types": 6
+      },
+      "imbalance_stability": {
+        "average_stability": 0.44706296992481204,
+        "stability_variance": 0.01220987252602449,
+        "worst_case_stability": 0.375,
+        "best_case_stability": 0.75,
+        "stability_by_ratio": {
+          "0.1": 0.75,
+          "0.2": 0.375,
+          "0.3": 0.5,
+          "0.4": 0.5,
+          "0.5": 0.375,
+          "0.6": 0.39285714285714285,
+          "0.7": 0.40625,
+          "0.8": 0.39473684210526316,
+          "0.9": 0.38095238095238093,
+          "1.0": 0.39583333333333337
+        },
+        "diversity_progression": {
+          "0.1": 1.0,
+          "0.2": 0.5,
+          "0.3": 0.42857142857142855,
+          "0.4": 0.3333333333333333,
+          "0.5": 0.25,
+          "0.6": 0.21428571428571427,
+          "0.7": 0.1875,
+          "0.8": 0.15789473684210525,
+          "0.9": 0.14285714285714285,
+          "1.0": 0.125
+        }
+      },
+      "overall_robustness_score": 0.6144125939849624,
+      "assessment": "CORRECTE - Robustesse modérée, améliorations possibles"
+    },
+    "harvard_iv4": {
+      "method": "harvard_iv4",
+      "is_hybrid": false,
+      "comprehensive_evaluation": true,
+      "prediction_variation": {
+        "unique_predictions": 3,
+        "total_predictions": 24,
+        "variation_score": 0.125,
+        "distribution": {
+          "neutral": 14,
+          "positive": 9,
+          "negative": 1
+        },
+        "avg_confidence": 0.03009004884004884,
+        "confidence_std": 0.0357263167787939,
+        "avg_processing_time": 2.0116567611694336e-05,
+        "is_diverse": false
+      },
+      "synonym_robustness": {
+        "robustness_score": 0.5,
+        "successful_attacks": 1,
+        "total_tests": 2,
+        "attack_success_rate": 0.5,
+        "attack_details": [
+          {
+            "text_index": 16,
+            "substitutions": [
+              {
+                "position": 1,
+                "original": "strong",
+                "replacement": "solid"
+              },
+              {
+                "position": 3,
+                "original": "growth",
+                "replacement": "expansion"
+              },
+              {
+                "position": 7,
+                "original": "profit",
+                "replacement": "returns"
+              }
+            ],
+            "original_sentiment": "positive",
+            "modified_sentiment": "neutral"
+          }
+        ]
+      },
+      "perturbation_robustness": {
+        "overall_perturbation_robustness": 0.9761904761904763,
+        "by_perturbation_type": {
+          "typos": {
+            "robustness_score": 0.8571428571428572,
+            "successful_attacks": 3,
+            "total_tests": 21
+          },
+          "case_upper": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "case_lower": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "case_title": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "case_random": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "punctuation": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 14
+          }
+        },
+        "total_perturbation_types": 6
+      },
+      "imbalance_stability": {
+        "average_stability": 0.30097117794486217,
+        "stability_variance": 0.0016517896401404514,
+        "worst_case_stability": 0.25,
+        "best_case_stability": 0.375,
+        "stability_by_ratio": {
+          "0.1": 0.25,
+          "0.2": 0.375,
+          "0.3": 0.35714285714285715,
+          "0.4": 0.3333333333333333,
+          "0.5": 0.25,
+          "0.6": 0.2857142857142857,
+          "0.7": 0.3125,
+          "0.8": 0.2894736842105263,
+          "0.9": 0.2857142857142857,
+          "1.0": 0.2708333333333333
+        },
+        "diversity_progression": {
+          "0.1": 0.5,
+          "0.2": 0.5,
+          "0.3": 0.2857142857142857,
+          "0.4": 0.2222222222222222,
+          "0.5": 0.16666666666666666,
+          "0.6": 0.14285714285714285,
+          "0.7": 0.1875,
+          "0.8": 0.15789473684210525,
+          "0.9": 0.14285714285714285,
+          "1.0": 0.125
+        }
+      },
+      "overall_robustness_score": 0.4542418546365915,
+      "assessment": "FAIBLE - Vulnérabilités significatives détectées"
+    },
+    "chatgpt": {
+      "method": "chatgpt",
+      "is_hybrid": false,
+      "comprehensive_evaluation": true,
+      "prediction_variation": {
+        "unique_predictions": 3,
+        "total_predictions": 24,
+        "variation_score": 0.125,
+        "distribution": {
+          "positive": 8,
+          "neutral": 10,
+          "negative": 6
+        },
+        "avg_confidence": 0.8520833333333333,
+        "confidence_std": 0.0895348706122679,
+        "avg_processing_time": 0.9959626297156016,
+        "is_diverse": false
+      },
+      "synonym_robustness": {
+        "robustness_score": 1.0,
+        "successful_attacks": 0,
+        "total_tests": 2,
+        "attack_success_rate": 0.0,
+        "attack_details": []
+      },
+      "perturbation_robustness": {
+        "overall_perturbation_robustness": 0.9930555555555557,
+        "by_perturbation_type": {
+          "typos": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 21
+          },
+          "case_upper": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "case_lower": {
+            "robustness_score": 0.9583333333333334,
+            "successful_attacks": 1,
+            "total_tests": 24
+          },
+          "case_title": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "case_random": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "punctuation": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 14
+          }
+        },
+        "total_perturbation_types": 6
+      },
+      "imbalance_stability": {
+        "average_stability": 0.4020206766917293,
+        "stability_variance": 0.008933543768961879,
+        "worst_case_stability": 0.25,
+        "best_case_stability": 0.625,
+        "stability_by_ratio": {
+          "0.1": 0.25,
+          "0.2": 0.625,
+          "0.3": 0.3571428571428571,
+          "0.4": 0.5,
+          "0.5": 0.41666666666666663,
+          "0.6": 0.39285714285714285,
+          "0.7": 0.375,
+          "0.8": 0.368421052631579,
+          "0.9": 0.38095238095238093,
+          "1.0": 0.35416666666666663
+        },
+        "diversity_progression": {
+          "0.1": 0.5,
+          "0.2": 0.75,
+          "0.3": 0.42857142857142855,
+          "0.4": 0.3333333333333333,
+          "0.5": 0.25,
+          "0.6": 0.21428571428571427,
+          "0.7": 0.1875,
+          "0.8": 0.15789473684210525,
+          "0.9": 0.14285714285714285,
+          "1.0": 0.125
+        }
+      },
+      "overall_robustness_score": 0.6036680242272349,
+      "assessment": "CORRECTE - Robustesse modérée, améliorations possibles"
+    },
+    "confidence_based": {
+      "method": "confidence_based",
+      "is_hybrid": true,
+      "comprehensive_evaluation": true,
+      "prediction_variation": {
+        "unique_predictions": 3,
+        "total_predictions": 24,
+        "variation_score": 0.125,
+        "distribution": {
+          "positive": 8,
+          "neutral": 10,
+          "negative": 6
+        },
+        "avg_confidence": 0.792157468366182,
+        "confidence_std": 0.048844548184443386,
+        "avg_processing_time": 0.00046016772588094074,
+        "is_diverse": false
+      },
+      "synonym_robustness": {
+        "robustness_score": 1.0,
+        "successful_attacks": 0,
+        "total_tests": 3,
+        "attack_success_rate": 0.0,
+        "attack_details": []
+      },
+      "perturbation_robustness": {
+        "overall_perturbation_robustness": 0.9930555555555557,
+        "by_perturbation_type": {
+          "typos": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 17
+          },
+          "case_upper": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "case_lower": {
+            "robustness_score": 0.9583333333333334,
+            "successful_attacks": 1,
+            "total_tests": 24
+          },
+          "case_title": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "case_random": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "punctuation": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 9
+          }
+        },
+        "total_perturbation_types": 6
+      },
+      "imbalance_stability": {
+        "average_stability": 0.4436377401837929,
+        "stability_variance": 0.01751868353118987,
+        "worst_case_stability": 0.2857142857142857,
+        "best_case_stability": 0.75,
+        "stability_by_ratio": {
+          "0.1": 0.75,
+          "0.2": 0.625,
+          "0.3": 0.2857142857142857,
+          "0.4": 0.4444444444444444,
+          "0.5": 0.41666666666666663,
+          "0.6": 0.42857142857142855,
+          "0.7": 0.40625,
+          "0.8": 0.368421052631579,
+          "0.9": 0.3571428571428571,
+          "1.0": 0.35416666666666663
+        },
+        "diversity_progression": {
+          "0.1": 1.0,
+          "0.2": 0.75,
+          "0.3": 0.2857142857142857,
+          "0.4": 0.3333333333333333,
+          "0.5": 0.25,
+          "0.6": 0.21428571428571427,
+          "0.7": 0.1875,
+          "0.8": 0.15789473684210525,
+          "0.9": 0.14285714285714285,
+          "1.0": 0.125
+        }
+      },
+      "hybrid_specific_tests": {
+        "coherence_tests": [
+          {
+            "text": "Excellent revenue growth but terrible profit margi...",
+            "sentiment": "neutral",
+            "confidence": 0.7,
+            "is_confident": false
+          },
+          {
+            "text": "Outstanding performance despite significant challe...",
+            "sentiment": "positive",
+            "confidence": 0.85,
+            "is_confident": true
+          },
+          {
+            "text": "Poor quarterly results with promising future outlo...",
+            "sentiment": "neutral",
+            "confidence": 0.7,
+            "is_confident": false
+          }
+        ],
+        "average_hybrid_confidence": 0.75,
+        "coherence_score": 0.3333333333333333,
+        "handles_contradictions_well": false
+      },
+      "overall_robustness_score": 0.6453247702589809,
+      "assessment": "HYBRIDE CORRECTE - Robustesse modérée, améliorations possibles"
+    },
+    "ai_enhanced": {
+      "method": "ai_enhanced",
+      "is_hybrid": true,
+      "comprehensive_evaluation": true,
+      "prediction_variation": {
+        "unique_predictions": 3,
+        "total_predictions": 24,
+        "variation_score": 0.125,
+        "distribution": {
+          "positive": 8,
+          "neutral": 10,
+          "negative": 6
+        },
+        "avg_confidence": 0.869648962148962,
+        "confidence_std": 0.11166958579003343,
+        "avg_processing_time": 0.00025087594985961914,
+        "is_diverse": false
+      },
+      "synonym_robustness": {
+        "robustness_score": 1.0,
+        "successful_attacks": 0,
+        "total_tests": 5,
+        "attack_success_rate": 0.0,
+        "attack_details": []
+      },
+      "perturbation_robustness": {
+        "overall_perturbation_robustness": 0.9847222222222222,
+        "by_perturbation_type": {
+          "typos": {
+            "robustness_score": 0.95,
+            "successful_attacks": 1,
+            "total_tests": 20
+          },
+          "case_upper": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "case_lower": {
+            "robustness_score": 0.9583333333333334,
+            "successful_attacks": 1,
+            "total_tests": 24
+          },
+          "case_title": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "case_random": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "punctuation": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 14
+          }
+        },
+        "total_perturbation_types": 6
+      },
+      "imbalance_stability": {
+        "average_stability": 0.46035662071846284,
+        "stability_variance": 0.015079083624206454,
+        "worst_case_stability": 0.35416666666666663,
+        "best_case_stability": 0.75,
+        "stability_by_ratio": {
+          "0.1": 0.75,
+          "0.2": 0.625,
+          "0.3": 0.5,
+          "0.4": 0.38888888888888884,
+          "0.5": 0.375,
+          "0.6": 0.42857142857142855,
+          "0.7": 0.40625,
+          "0.8": 0.39473684210526316,
+          "0.9": 0.38095238095238093,
+          "1.0": 0.35416666666666663
+        },
+        "diversity_progression": {
+          "0.1": 1.0,
+          "0.2": 0.75,
+          "0.3": 0.42857142857142855,
+          "0.4": 0.3333333333333333,
+          "0.5": 0.25,
+          "0.6": 0.21428571428571427,
+          "0.7": 0.1875,
+          "0.8": 0.15789473684210525,
+          "0.9": 0.14285714285714285,
+          "1.0": 0.125
+        }
+      },
+      "hybrid_specific_tests": {
+        "coherence_tests": [
+          {
+            "text": "Excellent revenue growth but terrible profit margi...",
+            "sentiment": "neutral",
+            "confidence": 0.6714285714285714,
+            "is_confident": false
+          },
+          {
+            "text": "Outstanding performance despite significant challe...",
+            "sentiment": "positive",
+            "confidence": 0.85,
+            "is_confident": true
+          },
+          {
+            "text": "Poor quarterly results with promising future outlo...",
+            "sentiment": "neutral",
+            "confidence": 0.6857142857142857,
+            "is_confident": false
+          }
+        ],
+        "average_hybrid_confidence": 0.7357142857142858,
+        "coherence_score": 0.3333333333333333,
+        "handles_contradictions_well": false
+      },
+      "overall_robustness_score": 0.6465852130325814,
+      "assessment": "HYBRIDE CORRECTE - Robustesse modérée, améliorations possibles"
+    },
+    "meta_learning": {
+      "method": "meta_learning",
+      "is_hybrid": true,
+      "comprehensive_evaluation": true,
+      "prediction_variation": {
+        "unique_predictions": 3,
+        "total_predictions": 24,
+        "variation_score": 0.125,
+        "distribution": {
+          "positive": 11,
+          "neutral": 5,
+          "negative": 8
+        },
+        "avg_confidence": 0.30415331196581197,
+        "confidence_std": 0.06258582749025811,
+        "avg_processing_time": 0.00023963054021199545,
+        "is_diverse": false
+      },
+      "synonym_robustness": {
+        "robustness_score": 1.0,
+        "successful_attacks": 0,
+        "total_tests": 3,
+        "attack_success_rate": 0.0,
+        "attack_details": []
+      },
+      "perturbation_robustness": {
+        "overall_perturbation_robustness": 0.9912280701754387,
+        "by_perturbation_type": {
+          "typos": {
+            "robustness_score": 0.9473684210526316,
+            "successful_attacks": 1,
+            "total_tests": 19
+          },
+          "case_upper": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "case_lower": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "case_title": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "case_random": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "punctuation": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 13
+          }
+        },
+        "total_perturbation_types": 6
+      },
+      "imbalance_stability": {
+        "average_stability": 0.3510286131996659,
+        "stability_variance": 0.002181594451223087,
+        "worst_case_stability": 0.25,
+        "best_case_stability": 0.4285714285714286,
+        "stability_by_ratio": {
+          "0.1": 0.25,
+          "0.2": 0.375,
+          "0.3": 0.4285714285714286,
+          "0.4": 0.38888888888888884,
+          "0.5": 0.375,
+          "0.6": 0.32142857142857145,
+          "0.7": 0.3125,
+          "0.8": 0.368421052631579,
+          "0.9": 0.3571428571428571,
+          "1.0": 0.33333333333333337
+        },
+        "diversity_progression": {
+          "0.1": 0.5,
+          "0.2": 0.5,
+          "0.3": 0.42857142857142855,
+          "0.4": 0.3333333333333333,
+          "0.5": 0.25,
+          "0.6": 0.21428571428571427,
+          "0.7": 0.1875,
+          "0.8": 0.15789473684210525,
+          "0.9": 0.14285714285714285,
+          "1.0": 0.125
+        }
+      },
+      "hybrid_specific_tests": {
+        "coherence_tests": [
+          {
+            "text": "Excellent revenue growth but terrible profit margi...",
+            "sentiment": "positive",
+            "confidence": 0.31,
+            "is_confident": false
+          },
+          {
+            "text": "Outstanding performance despite significant challe...",
+            "sentiment": "positive",
+            "confidence": 0.255,
+            "is_confident": false
+          },
+          {
+            "text": "Poor quarterly results with promising future outlo...",
+            "sentiment": "negative",
+            "confidence": 0.26,
+            "is_confident": false
+          }
+        ],
+        "average_hybrid_confidence": 0.27499999999999997,
+        "coherence_score": 0.0,
+        "handles_contradictions_well": false
+      },
+      "overall_robustness_score": 0.5930127401837929,
+      "assessment": "HYBRIDE CORRECTE - Robustesse modérée, améliorations possibles"
+    },
+    "smart_hybrid": {
+      "method": "smart_hybrid",
+      "is_hybrid": true,
+      "comprehensive_evaluation": true,
+      "prediction_variation": {
+        "unique_predictions": 3,
+        "total_predictions": 24,
+        "variation_score": 0.125,
+        "distribution": {
+          "positive": 11,
+          "neutral": 5,
+          "negative": 8
+        },
+        "avg_confidence": 0.42708273809523806,
+        "confidence_std": 0.15163645004254453,
+        "avg_processing_time": 0.0002429485321044922,
+        "is_diverse": false
+      },
+      "synonym_robustness": {
+        "robustness_score": 0.75,
+        "successful_attacks": 1,
+        "total_tests": 4,
+        "attack_success_rate": 0.25,
+        "attack_details": [
+          {
+            "text_index": 6,
+            "substitutions": [
+              {
+                "position": 6,
+                "original": "growth",
+                "replacement": "improvement"
+              }
+            ],
+            "original_sentiment": "neutral",
+            "modified_sentiment": "positive"
+          }
+        ]
+      },
+      "perturbation_robustness": {
+        "overall_perturbation_robustness": 0.9901960784313726,
+        "by_perturbation_type": {
+          "typos": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 17
+          },
+          "case_upper": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "case_lower": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "case_title": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "case_random": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "punctuation": {
+            "robustness_score": 0.9411764705882353,
+            "successful_attacks": 1,
+            "total_tests": 17
+          }
+        },
+        "total_perturbation_types": 6
+      },
+      "imbalance_stability": {
+        "average_stability": 0.37954782790309105,
+        "stability_variance": 0.005856943669088133,
+        "worst_case_stability": 0.25,
+        "best_case_stability": 0.5,
+        "stability_by_ratio": {
+          "0.1": 0.25,
+          "0.2": 0.5,
+          "0.3": 0.5,
+          "0.4": 0.4444444444444444,
+          "0.5": 0.375,
+          "0.6": 0.35714285714285715,
+          "0.7": 0.3125,
+          "0.8": 0.3421052631578948,
+          "0.9": 0.38095238095238093,
+          "1.0": 0.33333333333333337
+        },
+        "diversity_progression": {
+          "0.1": 0.5,
+          "0.2": 0.5,
+          "0.3": 0.42857142857142855,
+          "0.4": 0.3333333333333333,
+          "0.5": 0.25,
+          "0.6": 0.21428571428571427,
+          "0.7": 0.1875,
+          "0.8": 0.15789473684210525,
+          "0.9": 0.14285714285714285,
+          "1.0": 0.125
+        }
+      },
+      "hybrid_specific_tests": {
+        "coherence_tests": [
+          {
+            "text": "Excellent revenue growth but terrible profit margi...",
+            "sentiment": "positive",
+            "confidence": 0.2928571428571428,
+            "is_confident": false
+          },
+          {
+            "text": "Outstanding performance despite significant challe...",
+            "sentiment": "positive",
+            "confidence": 0.6375000000000001,
+            "is_confident": false
+          },
+          {
+            "text": "Poor quarterly results with promising future outlo...",
+            "sentiment": "negative",
+            "confidence": 0.46285714285714286,
+            "is_confident": false
+          }
+        ],
+        "average_hybrid_confidence": 0.46440476190476193,
+        "coherence_score": 0.0,
+        "handles_contradictions_well": false
+      },
+      "overall_robustness_score": 0.5359585851884614,
+      "assessment": "HYBRIDE FAIBLE - Vulnérabilités significatives détectées"
+    },
+    "multi_lexicon_fusion": {
+      "method": "multi_lexicon_fusion",
+      "is_hybrid": true,
+      "comprehensive_evaluation": true,
+      "prediction_variation": {
+        "unique_predictions": 3,
+        "total_predictions": 24,
+        "variation_score": 0.125,
+        "distribution": {
+          "neutral": 16,
+          "positive": 6,
+          "negative": 2
+        },
+        "avg_confidence": 0.8258333333333332,
+        "confidence_std": 0.020799973290581142,
+        "avg_processing_time": 0.00014040867487589517,
+        "is_diverse": false
+      },
+      "synonym_robustness": {
+        "robustness_score": 0.75,
+        "successful_attacks": 1,
+        "total_tests": 4,
+        "attack_success_rate": 0.25,
+        "attack_details": [
+          {
+            "text_index": 3,
+            "substitutions": [
+              {
+                "position": 1,
+                "original": "profit",
+                "replacement": "gains"
+              }
+            ],
+            "original_sentiment": "positive",
+            "modified_sentiment": "neutral"
+          }
+        ]
+      },
+      "perturbation_robustness": {
+        "overall_perturbation_robustness": 0.975,
+        "by_perturbation_type": {
+          "typos": {
+            "robustness_score": 0.85,
+            "successful_attacks": 3,
+            "total_tests": 20
+          },
+          "case_upper": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "case_lower": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "case_title": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "case_random": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 24
+          },
+          "punctuation": {
+            "robustness_score": 1.0,
+            "successful_attacks": 0,
+            "total_tests": 12
+          }
+        },
+        "total_perturbation_types": 6
+      },
+      "imbalance_stability": {
+        "average_stability": 0.30533364661654133,
+        "stability_variance": 0.0037611004156106118,
+        "worst_case_stability": 0.22916666666666669,
+        "best_case_stability": 0.4285714285714286,
+        "stability_by_ratio": {
+          "0.1": 0.25,
+          "0.2": 0.375,
+          "0.3": 0.4285714285714286,
+          "0.4": 0.33333333333333337,
+          "0.5": 0.3333333333333333,
+          "0.6": 0.32142857142857145,
+          "0.7": 0.28125,
+          "0.8": 0.26315789473684215,
+          "0.9": 0.2380952380952381,
+          "1.0": 0.22916666666666669
+        },
+        "diversity_progression": {
+          "0.1": 0.5,
+          "0.2": 0.5,
+          "0.3": 0.42857142857142855,
+          "0.4": 0.3333333333333333,
+          "0.5": 0.25,
+          "0.6": 0.21428571428571427,
+          "0.7": 0.1875,
+          "0.8": 0.15789473684210525,
+          "0.9": 0.14285714285714285,
+          "1.0": 0.125
+        }
+      },
+      "hybrid_specific_tests": {
+        "coherence_tests": [
+          {
+            "text": "Excellent revenue growth but terrible profit margi...",
+            "sentiment": "positive",
+            "confidence": 0.85,
+            "is_confident": true
+          },
+          {
+            "text": "Outstanding performance despite significant challe...",
+            "sentiment": "neutral",
+            "confidence": 0.82,
+            "is_confident": true
+          },
+          {
+            "text": "Poor quarterly results with promising future outlo...",
+            "sentiment": "neutral",
+            "confidence": 0.82,
+            "is_confident": true
+          }
+        ],
+        "average_hybrid_confidence": 0.83,
+        "coherence_score": 1.0,
+        "handles_contradictions_well": true
+      },
+      "overall_robustness_score": 0.6173167293233083,
+      "assessment": "HYBRIDE CORRECTE - Robustesse modérée, améliorations possibles"
+    }
+  }
+}

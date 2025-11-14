@@ -1,0 +1,6 @@
+Strategy,Accuracy,F1,Precision (Neg),Precision (Neu),Precision (Pos),Recall (Neg),Recall (Neu),Recall (Pos),LLM Usage (%)
+Confidence-Based,0.831,0.824,0.858,0.809,0.891,0.851,0.936,0.599,81.3
+AI-Enhanced,0.835,0.828,0.888,0.81,0.891,0.851,0.943,0.599,100.0
+Meta-Learning,0.679,0.686,0.526,0.816,0.551,0.752,0.686,0.632,12.0
+Smart Hybrid,0.682,0.687,0.528,0.814,0.57,0.868,0.677,0.61,23.0
+Multi-Lexicon Fusion,0.821,0.814,0.779,0.827,0.832,0.876,0.922,0.585,6.4

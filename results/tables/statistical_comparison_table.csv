@@ -1,0 +1,5 @@
+Comparison,Statistic,P-value,Significant,Interpretation
+ChatGPT vs Confidence-Based,0.25,0.6171,No,4 prediction differences detected
+ChatGPT vs AI-Enhanced,N/A,N/A,No,Not applicable – identical predictions
+Confidence-Based vs Smart Hybrid,28.169,0.0001,Yes,805 vs 661 correct predictions
+AI-Enhanced vs Multi-Lexicon Fusion,0.308,0.5791,No,809 vs 796 correct predictions

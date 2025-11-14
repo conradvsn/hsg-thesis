@@ -1,0 +1,146 @@
+{
+  "timestamp": "2025-10-11 03:27:57",
+  "evaluation_metadata": {
+    "version": "Complete Robustness Evaluation v1.0",
+    "methods_evaluated": 3,
+    "evaluation_time_seconds": 153.8523187637329,
+    "test_texts_count": 20
+  },
+  "method_results": {
+    "loughran_mcdonald": {
+      "method": "loughran_mcdonald",
+      "comprehensive_test": true,
+      "prediction_variation": {
+        "unique_predictions": 3,
+        "total_predictions": 20,
+        "variation_score": 0.15,
+        "distribution": {
+          "positive": 8,
+          "neutral": 6,
+          "negative": 6
+        },
+        "avg_confidence": 0.1252020202020202,
+        "is_diverse": false
+      },
+      "synonym_robustness": {
+        "robustness_score": 1.0,
+        "successful_attacks": 0,
+        "total_tests": 20,
+        "attack_success_rate": 0.0
+      },
+      "perturbation_robustness": {
+        "typo_robustness": 1.0,
+        "case_robustness": 1.0,
+        "overall_perturbation_robustness": 1.0,
+        "typo_attacks": 0,
+        "case_attacks": 0,
+        "typo_total": 20,
+        "case_total": 60
+      },
+      "imbalance_stability": {
+        "average_stability": 0.34249999999999997,
+        "stability_variance": 0.047349999999999996,
+        "worst_performance": 0.15,
+        "stability_by_ratio": {
+          "0.2": 0.75,
+          "0.4": 0.375,
+          "0.6": 0.25,
+          "0.8": 0.1875,
+          "1.0": 0.15
+        }
+      },
+      "overall_robustness_score": 0.6559999999999999,
+      "assessment": "CORRECTE - Robustesse modérée"
+    },
+    "harvard_iv4": {
+      "method": "harvard_iv4",
+      "comprehensive_test": true,
+      "prediction_variation": {
+        "unique_predictions": 3,
+        "total_predictions": 20,
+        "variation_score": 0.15,
+        "distribution": {
+          "neutral": 12,
+          "positive": 5,
+          "negative": 3
+        },
+        "avg_confidence": 0.03762626262626263,
+        "is_diverse": false
+      },
+      "synonym_robustness": {
+        "robustness_score": 0.95,
+        "successful_attacks": 1,
+        "total_tests": 20,
+        "attack_success_rate": 0.05
+      },
+      "perturbation_robustness": {
+        "typo_robustness": 1.0,
+        "case_robustness": 1.0,
+        "overall_perturbation_robustness": 1.0,
+        "typo_attacks": 0,
+        "case_attacks": 0,
+        "typo_total": 20,
+        "case_total": 60
+      },
+      "imbalance_stability": {
+        "average_stability": 0.2925,
+        "stability_variance": 0.016599999999999997,
+        "worst_performance": 0.15,
+        "stability_by_ratio": {
+          "0.2": 0.5,
+          "0.4": 0.375,
+          "0.6": 0.25,
+          "0.8": 0.1875,
+          "1.0": 0.15
+        }
+      },
+      "overall_robustness_score": 0.631,
+      "assessment": "CORRECTE - Robustesse modérée"
+    },
+    "chatgpt": {
+      "method": "chatgpt",
+      "comprehensive_test": true,
+      "prediction_variation": {
+        "unique_predictions": 3,
+        "total_predictions": 20,
+        "variation_score": 0.15,
+        "distribution": {
+          "positive": 6,
+          "neutral": 8,
+          "negative": 6
+        },
+        "avg_confidence": 0.865,
+        "is_diverse": false
+      },
+      "synonym_robustness": {
+        "robustness_score": 0.95,
+        "successful_attacks": 1,
+        "total_tests": 20,
+        "attack_success_rate": 0.05
+      },
+      "perturbation_robustness": {
+        "typo_robustness": 0.95,
+        "case_robustness": 0.9666666666666667,
+        "overall_perturbation_robustness": 0.9583333333333333,
+        "typo_attacks": 1,
+        "case_attacks": 2,
+        "typo_total": 20,
+        "case_total": 60
+      },
+      "imbalance_stability": {
+        "average_stability": 0.34249999999999997,
+        "stability_variance": 0.047349999999999996,
+        "worst_performance": 0.15,
+        "stability_by_ratio": {
+          "0.2": 0.75,
+          "0.4": 0.375,
+          "0.6": 0.25,
+          "0.8": 0.1875,
+          "1.0": 0.15
+        }
+      },
+      "overall_robustness_score": 0.6305833333333333,
+      "assessment": "CORRECTE - Robustesse modérée"
+    }
+  }
+}

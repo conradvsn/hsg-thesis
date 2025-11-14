@@ -1,0 +1,83 @@
+{
+  "chatgpt": {
+    "confusion_matrix": [
+      [
+        19,
+        69,
+        32
+      ],
+      [
+        64,
+        397,
+        116
+      ],
+      [
+        33,
+        204,
+        35
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "accuracy_from_cm": 0.46542827657378744,
+    "total_samples": 969,
+    "diagonal_sum": 451
+  },
+  "harvard_iv4": {
+    "confusion_matrix": [
+      [
+        6,
+        100,
+        14
+      ],
+      [
+        17,
+        476,
+        84
+      ],
+      [
+        10,
+        228,
+        34
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "accuracy_from_cm": 0.5325077399380805,
+    "total_samples": 969,
+    "diagonal_sum": 516
+  },
+  "loughran_mcdonald": {
+    "confusion_matrix": [
+      [
+        12,
+        102,
+        6
+      ],
+      [
+        40,
+        499,
+        38
+      ],
+      [
+        15,
+        242,
+        15
+      ]
+    ],
+    "confusion_matrix_labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "accuracy_from_cm": 0.542827657378741,
+    "total_samples": 969,
+    "diagonal_sum": 526
+  }
+}

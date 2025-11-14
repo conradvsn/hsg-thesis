@@ -1,0 +1,7 @@
+| Strategy             |   LLM Usage (%) |   Cost ($) |   Latency (ms) |
+|:---------------------|----------------:|-----------:|---------------:|
+| Confidence-Based     |            81.3 |       4.02 |            690 |
+| AI-Enhanced          |           100   |       4.94 |            847 |
+| Meta-Learning        |            12   |       0.59 |            103 |
+| Smart Hybrid         |            23   |       1.14 |            196 |
+| Multi-Lexicon Fusion |             6.4 |       0.32 |             55 |

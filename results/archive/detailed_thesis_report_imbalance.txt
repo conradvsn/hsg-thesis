@@ -1,0 +1,67 @@
+====================================================================================================
+RAPPORT DÉTAILLÉ - ANALYSE DU DÉSÉQUILIBRE DES CLASSES
+Évaluation Rigoureuse des Techniques de Rééquilibrage
+pour l'Analyse de Sentiment Financier
+====================================================================================================
+
+CONTEXTE ACADÉMIQUE:
+Ce rapport présente une évaluation systématique des techniques de rééquilibrage
+appliquées à l'analyse de sentiment sur données financières textuelles.
+L'approche suit les standards académiques avec validation croisée répétée,
+tests statistiques de significativité et analyse de qualité des données synthétiques.
+
+MÉTHODOLOGIE:
+• Validation croisée stratifiée répétée (robustesse)
+• Tests de Wilcoxon et Mann-Whitney U (significativité)
+• Corrections de Bonferroni et Holm-Sidak (comparaisons multiples)
+• Métriques Cohen's d et Glass's delta (taille d'effet)
+• Analyse TF-IDF optimisée pour données financières
+
+RÉSULTATS DÉTAILLÉS:
+==================================================
+
+TABLE 1: Performances par Technique (F1-weighted sur test)
+----------------------------------------------------------------------
+Technique                 F1-Score   Amélioration Significatif
+----------------------------------------------------------------------
+adasyn                    0.747            +0.041 Non         
+smote_borderline1         0.745            +0.039 Non         
+random_oversample         0.742            +0.036 Non         
+smote_tomek               0.741            +0.035 Non         
+smote_svm                 0.740            +0.034 Non         
+smote_standard            0.738            +0.032 Non         
+tomek_links               0.708            +0.002 Non         
+baseline_original         0.706            +0.000 -           
+random_undersample        0.700            -0.006 Non         
+smote_enn                 0.700            -0.006 Non         
+edited_nearest_neighbours 0.536            -0.170 Non         
+----------------------------------------------------------------------
+
+ANALYSE STATISTIQUE:
+• Tests appliqués: Wilcoxon signed-rank, Mann-Whitney U
+• Corrections: Bonferroni et Holm-Sidak pour comparaisons multiples
+• Seuil de significativité: p < 0.05 (après correction)
+
+CONCLUSIONS ACADÉMIQUES:
+==================================================
+
+1. IMPACT DU DÉSÉQUILIBRE (MODÉRÉ):
+   • Ratio observé: 4.8:1
+   • Coefficient de Gini: 0.313
+   • Déséquilibre notable nécessitant intervention (ratio 3-5:1, Gini 0.4-0.6)
+
+2. RECOMMANDATIONS TECHNIQUES:
+   • Techniques de rééquilibrage recommandées (SMOTE/pondération)
+   • Validation croisée répétée obligatoire pour robustesse
+   • Tests statistiques avec corrections pour comparaisons multiples
+
+3. CONTRIBUTIONS SCIENTIFIQUES:
+   • Framework d'évaluation rigoureux spécialisé finance
+   • Métriques de qualité pour données synthétiques textuelles
+   • Protocole reproductible avec documentation complète
+   • Analyse comparative approfondie techniques SMOTE avancées
+
+
+====================================================================================================
+FIN DU RAPPORT DÉTAILLÉ
+====================================================================================================

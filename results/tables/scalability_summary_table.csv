@@ -1,0 +1,7 @@
+Strategy,LLM Usage (%),Cost per Text ($),Monthly Cost ($),Savings per Text ($),Monthly Savings ($),Savings (%)
+ChatGPT,100.0,0.0051,5100.0,0.0,0.0,0.0
+AI-Enhanced,100.0,0.0051,5100.0,0.0,0.0,0.0
+Confidence-Based,81.3,0.0041,4147.37,0.001,952.63,18.7
+Meta-Learning,12.0,0.0006,612.0,0.0045,4488.0,88.0
+Multi-Lexicon Fusion,6.4,0.0003,331.5,0.0048,4768.5,93.5
+Smart Hybrid,23.0,0.0012,1173.68,0.0039,3926.32,77.0

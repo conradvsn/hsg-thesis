@@ -1,0 +1,16 @@
+ÉVALUATION ROBUSTESSE COMPLÈTE - RAPPORT FINAL
+======================================================================
+Date: 2025-10-11 03:27:57
+Méthodes évaluées: 3
+Textes de test: 20
+
+CLASSEMENT FINAL:
+--------------------------------------------------
+ 1. loughran_mcdonald    Score: 0.656 | Var: 0.15 | Syn: 1.00 - CORRECTE - Robustesse modérée
+ 2. harvard_iv4          Score: 0.631 | Var: 0.15 | Syn: 0.95 - CORRECTE - Robustesse modérée
+ 3. chatgpt              Score: 0.631 | Var: 0.15 | Syn: 0.95 - CORRECTE - Robustesse modérée
+
+DÉTAILS PAR COMPOSANT:
+------------------------------
+Var = Variation des prédictions
+Syn = Robustesse aux synonymes

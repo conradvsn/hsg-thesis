@@ -1,0 +1,107 @@
+2025-10-12 02:32:49,896 - __main__ - INFO - 🚀 Début des tests FinBERT
+2025-10-12 02:32:49,896 - __main__ - INFO - 🤖 Test basique FinBERT
+2025-10-12 02:32:49,896 - src.models.finbert_analyzer - INFO - 🤖 Initialisation FinBERT: ProsusAI/finbert
+2025-10-12 02:33:45,461 - src.models.finbert_analyzer - INFO - ✅ FinBERT initialisé sur cpu
+2025-10-12 02:33:45,462 - __main__ - INFO - 📊 Tests individuels:
+2025-10-12 02:33:45,682 - __main__ - INFO -   1. Sentiment: positive | Confidence: 0.953
+2025-10-12 02:33:45,682 - __main__ - INFO -      Texte: The company reported strong quarterly earnings with revenue ...
+2025-10-12 02:33:45,717 - __main__ - INFO -   2. Sentiment: negative | Confidence: 0.970
+2025-10-12 02:33:45,717 - __main__ - INFO -      Texte: Market volatility and declining profits have raised concerns...
+2025-10-12 02:33:45,756 - __main__ - INFO -   3. Sentiment: positive | Confidence: 0.941
+2025-10-12 02:33:45,756 - __main__ - INFO -      Texte: The stock price remained stable despite mixed economic indic...
+2025-10-12 02:33:45,821 - __main__ - INFO -   4. Sentiment: positive | Confidence: 0.956
+2025-10-12 02:33:45,821 - __main__ - INFO -      Texte: Record-breaking revenue and profitability exceeded analyst e...
+2025-10-12 02:33:45,869 - __main__ - INFO -   5. Sentiment: negative | Confidence: 0.936
+2025-10-12 02:33:45,869 - __main__ - INFO -      Texte: Significant losses and operational challenges threaten the c...
+2025-10-12 02:33:45,869 - __main__ - INFO - 📊 Test batch:
+2025-10-12 02:33:45,953 - src.models.finbert_analyzer - INFO - FinBERT: 2/5 textes traités
+2025-10-12 02:33:46,098 - __main__ - INFO -   1. Batch - Sentiment: positive | Confidence: 0.953
+2025-10-12 02:33:46,099 - __main__ - INFO -   2. Batch - Sentiment: negative | Confidence: 0.970
+2025-10-12 02:33:46,099 - __main__ - INFO -   3. Batch - Sentiment: positive | Confidence: 0.941
+2025-10-12 02:33:46,099 - __main__ - INFO -   4. Batch - Sentiment: positive | Confidence: 0.956
+2025-10-12 02:33:46,099 - __main__ - INFO -   5. Batch - Sentiment: negative | Confidence: 0.936
+2025-10-12 02:33:46,099 - __main__ - INFO - ✅ Test basique FinBERT réussi
+2025-10-12 02:33:46,116 - __main__ - INFO - 📊 Test FinBERT sur dataset principal
+2025-10-12 02:33:46,116 - src.data_processing.preprocessor - INFO - Tentative de lecture avec encodage: iso-8859-1
+2025-10-12 02:33:46,133 - src.data_processing.preprocessor - INFO - ✅ Fichier lu avec succès avec l'encodage: iso-8859-1
+2025-10-12 02:33:46,133 - src.data_processing.preprocessor - INFO - Dataset chargé: 4846 échantillons
+2025-10-12 02:33:46,133 - src.data_processing.preprocessor - INFO - Nombre de colonnes: 2
+2025-10-12 02:33:46,133 - src.data_processing.preprocessor - INFO - Aperçu des premières lignes:
+2025-10-12 02:33:46,141 - src.data_processing.preprocessor - INFO -           0                                                  1
+0   neutral  According to Gran , the company has no plans t...
+1   neutral  Technopolis plans to develop in stages an area...
+2  negative  The international electronic industry company ...
+2025-10-12 02:33:46,141 - src.data_processing.preprocessor - INFO - ✅ Colonnes assignées: sentiment, text
+2025-10-12 02:33:46,142 - src.data_processing.preprocessor - INFO - Valeurs de sentiment uniques: ['neutral' 'negative' 'positive']
+2025-10-12 02:33:46,144 - src.data_processing.preprocessor - INFO - Sentiments après normalisation: ['neutral' 'negative' 'positive']
+2025-10-12 02:33:46,191 - src.data_processing.preprocessor - INFO - Split créé - Train: 3876, Test: 969
+2025-10-12 02:33:46,191 - __main__ - INFO - Dataset: 3876 train, 969 test
+2025-10-12 02:33:46,191 - src.models.finbert_analyzer - INFO - 🤖 Initialisation FinBERT: ProsusAI/finbert
+2025-10-12 02:33:47,023 - src.models.finbert_analyzer - INFO - ✅ FinBERT initialisé sur cpu
+2025-10-12 02:33:47,024 - __main__ - INFO - 🔄 Analyse FinBERT en cours...
+2025-10-12 02:33:47,719 - src.models.finbert_analyzer - INFO - FinBERT: 16/100 textes traités
+2025-10-12 02:33:50,783 - __main__ - INFO - 📈 Résultats FinBERT:
+2025-10-12 02:33:50,783 - __main__ - INFO -   ⏱️ Temps d'analyse: 3.75s (0.038s/texte)
+2025-10-12 02:33:50,783 - __main__ - INFO -   🎯 Accuracy: 0.910
+2025-10-12 02:33:50,783 - __main__ - ERROR - ❌ Erreur test dataset FinBERT: 'f1_score'
+2025-10-12 02:33:50,802 - __main__ - INFO - 🌐 Test FinBERT validation externe
+2025-10-12 02:33:50,808 - src.evaluation.external_validator_external_validation - INFO - ✅ Cache ChatGPT chargé: chatgpt_external_cache.json (2087 entrées)
+2025-10-12 02:33:50,808 - src.evaluation.external_validator_external_validation - INFO - 🎓 Academic External Validator initialisé
+2025-10-12 02:33:50,808 - src.evaluation.external_validator_external_validation - INFO - 📁 Données externes: /Users/conrad/financial_sentiment_thesis/data/raw/external/cached_sample.csv
+2025-10-12 02:33:50,808 - __main__ - INFO - 🔄 Validation externe FinBERT...
+2025-10-12 02:33:50,808 - src.evaluation.external_validator_external_validation - INFO - 🎓 === VALIDATION EXTERNE STRATÉGIES HYBRIDES ===
+2025-10-12 02:33:50,808 - src.evaluation.external_validator_external_validation - INFO - 🎓 === DÉBUT VALIDATION EXTERNE ACADÉMIQUE ===
+2025-10-12 02:33:50,808 - src.evaluation.external_validator_external_validation - INFO - 📊 Configuration: 50 échantillons cibles, seuil financier 0.02, confiance 0.95
+2025-10-12 02:33:50,808 - src.evaluation.external_validator_external_validation - INFO - 🎯 Mode cache-direct: utilisation des données pré-cachées
+2025-10-12 02:33:50,815 - src.evaluation.external_validator_external_validation - INFO - 📊 Mode cache-direct: 793 échantillons (100% cache hit garanti)
+2025-10-12 02:33:50,815 - src.evaluation.external_validator_external_validation - INFO - 📈 Relevance financière moyenne: 1.0
+2025-10-12 02:33:50,815 - src.evaluation.external_validator_external_validation - INFO - 🎯 Distribution: cache-optimized
+2025-10-12 02:33:50,816 - src.evaluation.external_validator_external_validation - INFO - 🎯 Filtrage financier: 793 → 793 échantillons
+2025-10-12 02:33:50,818 - src.evaluation.external_validator_external_validation - INFO - 📋 Échantillonnage stratifié: 50 échantillons finaux
+2025-10-12 02:33:50,818 - src.models.lexicon_analyzer - INFO - ✅ Fichier Loughran-McDonald trouvé: /Users/conrad/financial_sentiment_thesis/data/raw/LoughranMcDonald_MasterDictionary.xlsx
+2025-10-12 02:33:56,161 - src.models.lexicon_analyzer - INFO - Fichier LM lu. Colonnes: ['Word', 'Seq_num', 'Word Count', 'Word Proportion', 'Average Proportion', 'Std Dev', 'Doc Count', 'Negative', 'Positive', 'Uncertainty', 'Litigious', 'Strong_Modal', 'Weak_Modal', 'Constraining', 'Complexity', 'Syllables', 'Source']
+2025-10-12 02:33:56,162 - src.models.lexicon_analyzer - INFO - Forme: (86553, 17)
+2025-10-12 02:33:56,169 - src.models.lexicon_analyzer - INFO - Lexique LM chargé: 354 positifs, 2355 négatifs, 297 incertitude
+2025-10-12 02:33:56,169 - src.evaluation.external_validator_external_validation - INFO - ✅ Loughran-McDonald analyzer initialisé
+2025-10-12 02:33:56,497 - src.models.harvard_analyzer - INFO - Analyseur Harvard IV-4 initialisé avec pysentiment2
+2025-10-12 02:33:56,497 - src.models.harvard_analyzer - INFO - Test pysentiment2 réussi: {'Positive': np.int64(1), 'Negative': np.int64(0), 'Polarity': np.float64(0.9999990000010001), 'Subjectivity': np.float64(0.499999750000125)}
+2025-10-12 02:33:56,497 - src.evaluation.external_validator_external_validation - INFO - ✅ Harvard IV-4 analyzer initialisé
+2025-10-12 02:33:56,497 - src.models.finbert_analyzer - INFO - 🤖 Initialisation FinBERT: ProsusAI/finbert
+2025-10-12 02:34:01,206 - src.models.finbert_analyzer - INFO - ✅ FinBERT initialisé sur cpu
+2025-10-12 02:34:01,207 - src.evaluation.external_validator_external_validation - INFO - ✅ FinBERT analyzer initialisé
+2025-10-12 02:34:01,213 - src.evaluation.external_validator_external_validation - INFO - ✅ ChatGPT analyzer avec cache externe initialisé (2087 entrées)
+2025-10-12 02:34:01,213 - src.evaluation.external_validator_external_validation - INFO - 🔬 Phase d'évaluation des stratégies hybrides
+2025-10-12 02:34:01,213 - src.evaluation.external_validator_external_validation - INFO - 🔄 Évaluation stratégie: multi_lexicon_fusion
+2025-10-12 02:34:01,213 - src.models.hybrid_analyzer - INFO - Analyseur hybride ULTRA-AVANCÉ initialisé avec 3 analyseurs
+2025-10-12 02:34:01,236 - src.evaluation.external_validator_external_validation - INFO -   ✅ multi_lexicon_fusion: Accuracy=0.979, F1=0.979, Confidence=0.826
+2025-10-12 02:34:01,236 - src.evaluation.external_validator_external_validation - INFO - 🔄 Évaluation stratégie: ai_enhanced
+2025-10-12 02:34:01,236 - src.models.hybrid_analyzer - INFO - Analyseur hybride ULTRA-AVANCÉ initialisé avec 3 analyseurs
+2025-10-12 02:34:01,245 - src.evaluation.external_validator_external_validation - INFO -   ✅ ai_enhanced: Accuracy=1.000, F1=1.000, Confidence=0.832
+2025-10-12 02:34:01,245 - src.evaluation.external_validator_external_validation - INFO - 🔄 Évaluation stratégie: meta_learning
+2025-10-12 02:34:01,245 - src.models.hybrid_analyzer - INFO - Analyseur hybride ULTRA-AVANCÉ initialisé avec 3 analyseurs
+2025-10-12 02:34:01,252 - src.evaluation.external_validator_external_validation - INFO -   ✅ meta_learning: Accuracy=0.688, F1=0.702, Confidence=0.261
+2025-10-12 02:34:01,252 - src.evaluation.external_validator_external_validation - INFO - 🔄 Évaluation stratégie: confidence_based
+2025-10-12 02:34:01,252 - src.models.hybrid_analyzer - INFO - Analyseur hybride ULTRA-AVANCÉ initialisé avec 3 analyseurs
+2025-10-12 02:34:01,259 - src.evaluation.external_validator_external_validation - INFO -   ✅ confidence_based: Accuracy=1.000, F1=1.000, Confidence=0.823
+2025-10-12 02:34:01,260 - src.evaluation.external_validator_external_validation - INFO - 🔄 Évaluation stratégie: smart_hybrid
+2025-10-12 02:34:01,260 - src.models.hybrid_analyzer - INFO - Analyseur hybride ULTRA-AVANCÉ initialisé avec 3 analyseurs
+2025-10-12 02:34:01,269 - src.evaluation.external_validator_external_validation - INFO -   ✅ smart_hybrid: Accuracy=0.729, F1=0.726, Confidence=0.459
+2025-10-12 02:34:01,269 - src.evaluation.external_validator_external_validation - INFO - 🏛️ Phase d'évaluation des analyseurs individuels
+2025-10-12 02:34:01,269 - src.evaluation.external_validator_external_validation - INFO - 🔄 Évaluation analyseur: Harvard IV-4
+2025-10-12 02:34:01,272 - src.evaluation.external_validator_external_validation - INFO -   ✅ Harvard IV-4: Accuracy=0.417, F1=0.377, Confidence=0.023
+2025-10-12 02:34:01,272 - src.evaluation.external_validator_external_validation - INFO - 🔄 Évaluation analyseur: Loughran-McDonald
+2025-10-12 02:34:01,276 - src.evaluation.external_validator_external_validation - INFO -   ✅ Loughran-McDonald: Accuracy=0.542, F1=0.456, Confidence=0.009
+2025-10-12 02:34:01,276 - src.evaluation.external_validator_external_validation - INFO - 🔄 Évaluation analyseur: FinBERT
+2025-10-12 02:34:04,444 - src.evaluation.external_validator_external_validation - INFO -   ✅ FinBERT: Accuracy=0.667, F1=0.663, Confidence=0.882
+2025-10-12 02:34:04,444 - src.evaluation.external_validator_external_validation - INFO - 🔄 Évaluation analyseur: ChatGPT
+2025-10-12 02:34:04,448 - src.evaluation.external_validator_external_validation - INFO -   ✅ ChatGPT: Accuracy=1.000, F1=1.000, Confidence=0.832
+2025-10-12 02:34:04,448 - src.evaluation.external_validator_external_validation - INFO - 🤖 Phase d'évaluation ChatGPT baseline
+2025-10-12 02:34:04,448 - src.evaluation.external_validator_external_validation - INFO - 🤖 Évaluation ChatGPT sur 48 échantillons
+2025-10-12 02:34:04,451 - src.evaluation.external_validator_external_validation - INFO - 📊 Phase d'analyse statistique comparative
+2025-10-12 02:34:04,451 - src.evaluation.external_validator_external_validation - INFO - 🎯 Phase d'analyse de généralisation
+2025-10-12 02:34:04,454 - src.evaluation.external_validator_external_validation - INFO - ✅ === VALIDATION EXTERNE TERMINÉE ===
+2025-10-12 02:34:04,454 - src.evaluation.external_validator_external_validation - INFO - ✅ Validation externe terminée avec succès
+2025-10-12 02:34:04,454 - __main__ - WARNING - ⚠️ Pas de résultats FinBERT dans la validation externe
+2025-10-12 02:34:04,454 - __main__ - INFO - ✅ Test validation externe FinBERT réussi
+2025-10-12 02:34:04,485 - __main__ - INFO - 🎯 Tests terminés: 2/3 réussis
+2025-10-12 02:34:04,485 - __main__ - WARNING - ⚠️ 1 test(s) ont échoué

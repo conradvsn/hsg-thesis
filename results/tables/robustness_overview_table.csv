@@ -1,0 +1,10 @@
+Strategy,Overall Score,Prediction Variation,Avg Confidence,Synonym Robustness,Perturbation Robustness,Imbalance Stability
+Loughran-McDonald,0.815,0.125,0.109,1.0,1.0,0.447
+Harvard IV-4,0.592,0.125,0.03,0.5,0.976,0.301
+ChatGPT,0.798,0.125,0.852,1.0,0.993,0.402
+FinBERT,0.943,0.125,0.867,1.0,0.875,0.954
+Confidence-Based,0.812,0.125,0.792,1.0,0.993,0.444
+AI-Enhanced,0.815,0.125,0.87,1.0,0.985,0.46
+Meta-Learning,0.781,0.125,0.304,1.0,0.991,0.351
+Smart Hybrid,0.706,0.125,0.427,0.75,0.99,0.38
+Multi-Lexicon Fusion,0.677,0.125,0.826,0.75,0.975,0.305

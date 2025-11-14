@@ -1,0 +1,137 @@
+{
+  "Confidence Based": {
+    "matrix": [
+      [
+        103,
+        18,
+        0
+      ],
+      [
+        17,
+        539,
+        20
+      ],
+      [
+        0,
+        109,
+        163
+      ]
+    ],
+    "labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "accuracy": 0.8307533539731682,
+    "correct_predictions": 805,
+    "total_samples": 969
+  },
+  "AI Enhanced": {
+    "matrix": [
+      [
+        103,
+        18,
+        0
+      ],
+      [
+        13,
+        543,
+        20
+      ],
+      [
+        0,
+        109,
+        163
+      ]
+    ],
+    "labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "accuracy": 0.8348813209494325,
+    "correct_predictions": 809,
+    "total_samples": 969
+  },
+  "Meta Learning": {
+    "matrix": [
+      [
+        91,
+        12,
+        18
+      ],
+      [
+        59,
+        395,
+        122
+      ],
+      [
+        23,
+        77,
+        172
+      ]
+    ],
+    "labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "accuracy": 0.6790505675954592,
+    "correct_predictions": 658,
+    "total_samples": 969
+  },
+  "Smart Hybrid": {
+    "matrix": [
+      [
+        105,
+        14,
+        2
+      ],
+      [
+        63,
+        390,
+        123
+      ],
+      [
+        31,
+        75,
+        166
+      ]
+    ],
+    "labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "accuracy": 0.6821465428276574,
+    "correct_predictions": 661,
+    "total_samples": 969
+  },
+  "Multi Lexicon Fusion": {
+    "matrix": [
+      [
+        106,
+        12,
+        3
+      ],
+      [
+        16,
+        531,
+        29
+      ],
+      [
+        14,
+        99,
+        159
+      ]
+    ],
+    "labels": [
+      "negative",
+      "neutral",
+      "positive"
+    ],
+    "accuracy": 0.8214654282765738,
+    "correct_predictions": 796,
+    "total_samples": 969
+  }
+}

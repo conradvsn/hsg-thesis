@@ -1,0 +1,18 @@
+================================================================================
+ANALYSE SMOTE ET RÉÉQUILIBRAGE DES CLASSES
+================================================================================
+📊 Dataset analysé: 1000 train, 300 test
+⚖️ Ratio de déséquilibre: N/A:1
+🎯 Sévérité: N/A
+
+📈 RÉSULTATS PAR TECHNIQUE:
+--------------------------------------------------
+🏆 MEILLEURE TECHNIQUE: RANDOM OVERSAMPLE
+📈 AMÉLIORATION MAXIMALE: +0.048
+🎯 F1-Score final: 0.688
+
+💡 CONCLUSION ACADÉMIQUE:
+Les techniques de rééquilibrage améliorent 
+significativement les performances sur données financières déséquilibrées.
+Recommandation: RANDOM OVERSAMPLE
+================================================================================

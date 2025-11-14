@@ -1,0 +1,66 @@
+====================================================================================================
+BINARY EVALUATION REPORT (POSITIVE vs NEGATIVE) - NO NEUTRALS
+====================================================================================================
+
+Config: {'apply_conf_threshold': False, 'confidence_threshold': 0.0, 'discard_low_confidence': False, 'do_oversample_train': True, 'target_per_class': None, 'max_eval_samples': None}
+Test size (binary): 393
+Class distribution (test): {'positive': 272, 'negative': 121}
+
+--- Analyzer: loughran_mcdonald ---
+  [baseline] n_evaluated: 393
+  Confusion Matrix (rows=true, cols=pred):
+      	negative	positive
+  negative	51	70
+  positive	37	235
+  Metrics (weighted): Acc=0.728 Prec=0.712 Rec=0.728 F1=0.714
+   - negative: Prec=0.580 Rec=0.421 F1=0.488 (support=121.0)
+   - positive: Prec=0.770 Rec=0.864 F1=0.815 (support=272.0)
+
+  [oversampled_context] n_evaluated: 393
+  Confusion Matrix (rows=true, cols=pred):
+      	negative	positive
+  negative	51	70
+  positive	37	235
+  Metrics (weighted): Acc=0.728 Prec=0.712 Rec=0.728 F1=0.714
+   - negative: Prec=0.580 Rec=0.421 F1=0.488 (support=121.0)
+   - positive: Prec=0.770 Rec=0.864 F1=0.815 (support=272.0)
+
+--- Analyzer: harvard_iv4 ---
+  [baseline] n_evaluated: 393
+  Confusion Matrix (rows=true, cols=pred):
+      	negative	positive
+  negative	18	103
+  positive	27	245
+  Metrics (weighted): Acc=0.669 Prec=0.610 Rec=0.669 F1=0.614
+   - negative: Prec=0.400 Rec=0.149 F1=0.217 (support=121.0)
+   - positive: Prec=0.704 Rec=0.901 F1=0.790 (support=272.0)
+
+  [oversampled_context] n_evaluated: 393
+  Confusion Matrix (rows=true, cols=pred):
+      	negative	positive
+  negative	18	103
+  positive	27	245
+  Metrics (weighted): Acc=0.669 Prec=0.610 Rec=0.669 F1=0.614
+   - negative: Prec=0.400 Rec=0.149 F1=0.217 (support=121.0)
+   - positive: Prec=0.704 Rec=0.901 F1=0.790 (support=272.0)
+
+--- Analyzer: chatgpt ---
+  [baseline] n_evaluated: 393
+  Confusion Matrix (rows=true, cols=pred):
+      	negative	positive
+  negative	103	18
+  positive	0	272
+  Metrics (weighted): Acc=0.954 Prec=0.957 Rec=0.954 F1=0.953
+   - negative: Prec=1.000 Rec=0.851 F1=0.920 (support=121.0)
+   - positive: Prec=0.938 Rec=1.000 F1=0.968 (support=272.0)
+
+  [oversampled_context] n_evaluated: 393
+  Confusion Matrix (rows=true, cols=pred):
+      	negative	positive
+  negative	103	18
+  positive	0	272
+  Metrics (weighted): Acc=0.954 Prec=0.957 Rec=0.954 F1=0.953
+   - negative: Prec=1.000 Rec=0.851 F1=0.920 (support=121.0)
+   - positive: Prec=0.938 Rec=1.000 F1=0.968 (support=272.0)
+
+====================================================================================================

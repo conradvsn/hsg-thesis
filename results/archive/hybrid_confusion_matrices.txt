@@ -1,0 +1,84 @@
+================================================================================
+CONFUSION MATRICES - HYBRID STRATEGIES
+================================================================================
+
+================================================================================
+CONFUSION MATRIX: Confidence Based
+================================================================================
+Accuracy: 0.8308 (83.1%)
+Correct Predictions: 805
+Total Samples: 969
+Labels: negative, neutral, positive
+
+          Predicted negative  Predicted neutral  Predicted positive  Total
+negative                 103                 18                   0    121
+neutral                   17                539                  20    576
+positive                   0                109                 163    272
+Total                    120                666                 183    969
+
+================================================================================
+CONFUSION MATRIX: AI Enhanced
+================================================================================
+Accuracy: 0.8349 (83.5%)
+Correct Predictions: 809
+Total Samples: 969
+Labels: negative, neutral, positive
+
+          Predicted negative  Predicted neutral  Predicted positive  Total
+negative                 103                 18                   0    121
+neutral                   13                543                  20    576
+positive                   0                109                 163    272
+Total                    116                670                 183    969
+
+================================================================================
+CONFUSION MATRIX: Meta Learning
+================================================================================
+Accuracy: 0.6791 (67.9%)
+Correct Predictions: 658
+Total Samples: 969
+Labels: negative, neutral, positive
+
+          Predicted negative  Predicted neutral  Predicted positive  Total
+negative                  91                 12                  18    121
+neutral                   59                395                 122    576
+positive                  23                 77                 172    272
+Total                    173                484                 312    969
+
+================================================================================
+CONFUSION MATRIX: Smart Hybrid
+================================================================================
+Accuracy: 0.6821 (68.2%)
+Correct Predictions: 661
+Total Samples: 969
+Labels: negative, neutral, positive
+
+          Predicted negative  Predicted neutral  Predicted positive  Total
+negative                 105                 14                   2    121
+neutral                   63                390                 123    576
+positive                  31                 75                 166    272
+Total                    199                479                 291    969
+
+================================================================================
+CONFUSION MATRIX: Multi Lexicon Fusion
+================================================================================
+Accuracy: 0.8215 (82.1%)
+Correct Predictions: 796
+Total Samples: 969
+Labels: negative, neutral, positive
+
+          Predicted negative  Predicted neutral  Predicted positive  Total
+negative                 106                 12                   3    121
+neutral                   16                531                  29    576
+positive                  14                 99                 159    272
+Total                    136                642                 191    969
+
+================================================================================
+SUMMARY
+================================================================================
+Strategy                  Accuracy     Correct    Total     
+--------------------------------------------------------------------------------
+Confidence Based            83.1%        805       969
+AI Enhanced                 83.5%        809       969
+Meta Learning               67.9%        658       969
+Smart Hybrid                68.2%        661       969
+Multi Lexicon Fusion        82.1%        796       969

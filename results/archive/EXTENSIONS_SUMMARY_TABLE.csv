@@ -1,0 +1,10 @@
+Analyseur,Confiance_Moyenne,Confiance_Écart_Type,SSL_Amélioration,SSL_F1_Final,SMOTE_Meilleure_Technique,SMOTE_Amélioration,Pondération_Stratégie,Pondération_Score,Score_Global_Extensions
+Ai Enhanced,0.835,0.061,+0.034,0.863,ADASYN,+0.041,uniform,0.836,84.5/100
+Chatgpt,0.832,0.058,+0.033,0.863,ADASYN,+0.041,uniform,0.836,84.4/100
+Confidence Based,0.820,0.053,+0.032,0.854,ADASYN,+0.041,uniform,0.836,83.7/100
+Multi Lexicon Fusion,0.831,0.025,+0.033,0.842,ADASYN,+0.041,uniform,0.837,83.7/100
+Finbert,0.500,0.000,+0.041,0.942,ADASYN,+0.041,uniform,0.920,78.7/100
+Smart Hybrid,0.461,0.161,+0.042,0.736,ADASYN,+0.041,uniform,0.735,64.4/100
+Meta Learning,0.262,0.024,+0.000,0.689,ADASYN,+0.041,uniform,0.732,56.1/100
+Loughran Mcdonald,0.067,0.036,+0.000,0.519,ADASYN,+0.041,uniform,0.548,37.8/100
+Harvard Iv4,0.073,0.040,+0.000,0.484,ADASYN,+0.041,uniform,0.452,33.6/100

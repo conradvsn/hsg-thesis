@@ -1,0 +1,312 @@
+====================================================================================================
+RAPPORT ACADÉMIQUE - ÉVALUATION BINAIRE POSITIVE vs NEGATIVE
+Analyse de la discrimination pure sans échantillons neutres
+====================================================================================================
+
+📅 Date d'évaluation: 2025-10-14 19:16:42
+
+MÉTHODOLOGIE D'ÉVALUATION BINAIRE:
+--------------------------------------------------
+• Stratégie mapping neutres: score_based
+• Échantillons totaux: 969
+• Distribution classes: {'positive': 848, 'negative': 121}
+• Ratio d'équilibre: 0.143
+
+OBJECTIF ACADÉMIQUE:
+Évaluer la capacité de discrimination pure positive vs negative
+en éliminant le biais potentiel des échantillons neutres.
+
+RÉSULTATS DÉTAILLÉS PAR ANALYSEUR:
+--------------------------------------------------
+📊 LOUGHRAN_MCDONALD:
+   • F1-weighted: 0.842
+   • Precision: 0.848
+   • Recall: 0.838
+   • Matthews Correlation: 0.302
+   • Negative: P=0.370 R=0.421 F1=0.394 (n=121.0)
+   • Positive: P=0.916 R=0.897 F1=0.906 (n=848.0)
+   • Matrice de confusion (lignes=vraies, colonnes=prédites):
+     		Negative	Positive
+     Negative	[51, 70]		[87, 761]
+     Positive	[87, 761]		761
+
+📊 HARVARD_IV4:
+   • F1-weighted: 0.813
+   • Precision: 0.801
+   • Recall: 0.828
+   • Matthews Correlation: 0.087
+   • Negative: P=0.220 R=0.149 F1=0.177 (n=121.0)
+   • Positive: P=0.884 R=0.925 F1=0.904 (n=848.0)
+   • Matrice de confusion (lignes=vraies, colonnes=prédites):
+     		Negative	Positive
+     Negative	[18, 103]		[64, 784]
+     Positive	[64, 784]		784
+
+📊 CHATGPT:
+   • F1-weighted: 0.968
+   • Precision: 0.968
+   • Recall: 0.968
+   • Matthews Correlation: 0.851
+   • Negative: P=0.888 R=0.851 F1=0.869 (n=121.0)
+   • Positive: P=0.979 R=0.985 F1=0.982 (n=848.0)
+   • Matrice de confusion (lignes=vraies, colonnes=prédites):
+     		Negative	Positive
+     Negative	[103, 18]		[13, 835]
+     Positive	[13, 835]		835
+
+📊 HYBRID_CONFIDENCE_BASED:
+   • F1-weighted: 0.964
+   • Precision: 0.964
+   • Recall: 0.964
+   • Matthews Correlation: 0.834
+   • Negative: P=0.858 R=0.851 F1=0.855 (n=121.0)
+   • Positive: P=0.979 R=0.980 F1=0.979 (n=848.0)
+   • Matrice de confusion (lignes=vraies, colonnes=prédites):
+     		Negative	Positive
+     Negative	[103, 18]		[17, 831]
+     Positive	[17, 831]		831
+
+📊 HYBRID_AI_ENHANCED:
+   • F1-weighted: 0.968
+   • Precision: 0.968
+   • Recall: 0.968
+   • Matthews Correlation: 0.851
+   • Negative: P=0.888 R=0.851 F1=0.869 (n=121.0)
+   • Positive: P=0.979 R=0.985 F1=0.982 (n=848.0)
+   • Matrice de confusion (lignes=vraies, colonnes=prédites):
+     		Negative	Positive
+     Negative	[103, 18]		[13, 835]
+     Positive	[13, 835]		835
+
+📊 HYBRID_META_LEARNING:
+   • F1-weighted: 0.893
+   • Precision: 0.908
+   • Recall: 0.884
+   • Matthews Correlation: 0.566
+   • Negative: P=0.526 R=0.752 F1=0.619 (n=121.0)
+   • Positive: P=0.962 R=0.903 F1=0.932 (n=848.0)
+   • Matrice de confusion (lignes=vraies, colonnes=prédites):
+     		Negative	Positive
+     Negative	[91, 30]		[82, 766]
+     Positive	[82, 766]		766
+
+📊 HYBRID_SMART_HYBRID:
+   • F1-weighted: 0.898
+   • Precision: 0.923
+   • Recall: 0.886
+   • Matthews Correlation: 0.619
+   • Negative: P=0.528 R=0.868 F1=0.656 (n=121.0)
+   • Positive: P=0.979 R=0.889 F1=0.932 (n=848.0)
+   • Matrice de confusion (lignes=vraies, colonnes=prédites):
+     		Negative	Positive
+     Negative	[105, 16]		[94, 754]
+     Positive	[94, 754]		754
+
+📊 HYBRID_MULTI_LEXICON_FUSION:
+   • F1-weighted: 0.955
+   • Precision: 0.957
+   • Recall: 0.954
+   • Matthews Correlation: 0.800
+   • Negative: P=0.779 R=0.876 F1=0.825 (n=121.0)
+   • Positive: P=0.982 R=0.965 F1=0.973 (n=848.0)
+   • Matrice de confusion (lignes=vraies, colonnes=prédites):
+     		Negative	Positive
+     Negative	[106, 15]		[30, 818]
+     Positive	[30, 818]		818
+
+TESTS STATISTIQUES DE SIGNIFICATIVITÉ:
+--------------------------------------------------
+🔬 LOUGHRAN MCDONALD VS HARVARD IV4:
+   • Différence F1: 0.0294
+   • p-value: 0.0859
+   • Significatif (α=0.05): ❌ NON
+   • Interprétation: Différence non significative (p=0.0859)
+
+🔬 LOUGHRAN MCDONALD VS CHATGPT:
+   • Différence F1: -0.1252
+   • p-value: 0.0000
+   • Significatif (α=0.05): ✅ OUI
+   • Interprétation: Différence significative (p=0.0000)
+
+🔬 LOUGHRAN MCDONALD VS HYBRID CONFIDENCE BASED:
+   • Différence F1: -0.1213
+   • p-value: 0.0000
+   • Significatif (α=0.05): ✅ OUI
+   • Interprétation: Différence significative (p=0.0000)
+
+🔬 LOUGHRAN MCDONALD VS HYBRID AI ENHANCED:
+   • Différence F1: -0.1252
+   • p-value: 0.0000
+   • Significatif (α=0.05): ✅ OUI
+   • Interprétation: Différence significative (p=0.0000)
+
+🔬 LOUGHRAN MCDONALD VS HYBRID META LEARNING:
+   • Différence F1: -0.0503
+   • p-value: 0.0010
+   • Significatif (α=0.05): ✅ OUI
+   • Interprétation: Différence significative (p=0.0010)
+
+🔬 LOUGHRAN MCDONALD VS HYBRID SMART HYBRID:
+   • Différence F1: -0.0551
+   • p-value: 0.0003
+   • Significatif (α=0.05): ✅ OUI
+   • Interprétation: Différence significative (p=0.0003)
+
+🔬 LOUGHRAN MCDONALD VS HYBRID MULTI LEXICON FUSION:
+   • Différence F1: -0.1122
+   • p-value: 0.0000
+   • Significatif (α=0.05): ✅ OUI
+   • Interprétation: Différence significative (p=0.0000)
+
+🔬 HARVARD IV4 VS CHATGPT:
+   • Différence F1: -0.1547
+   • p-value: 0.0000
+   • Significatif (α=0.05): ✅ OUI
+   • Interprétation: Différence significative (p=0.0000)
+
+🔬 HARVARD IV4 VS HYBRID CONFIDENCE BASED:
+   • Différence F1: -0.1508
+   • p-value: 0.0000
+   • Significatif (α=0.05): ✅ OUI
+   • Interprétation: Différence significative (p=0.0000)
+
+🔬 HARVARD IV4 VS HYBRID AI ENHANCED:
+   • Différence F1: -0.1547
+   • p-value: 0.0000
+   • Significatif (α=0.05): ✅ OUI
+   • Interprétation: Différence significative (p=0.0000)
+
+🔬 HARVARD IV4 VS HYBRID META LEARNING:
+   • Différence F1: -0.0798
+   • p-value: 0.0000
+   • Significatif (α=0.05): ✅ OUI
+   • Interprétation: Différence significative (p=0.0000)
+
+🔬 HARVARD IV4 VS HYBRID SMART HYBRID:
+   • Différence F1: -0.0845
+   • p-value: 0.0000
+   • Significatif (α=0.05): ✅ OUI
+   • Interprétation: Différence significative (p=0.0000)
+
+🔬 HARVARD IV4 VS HYBRID MULTI LEXICON FUSION:
+   • Différence F1: -0.1417
+   • p-value: 0.0000
+   • Significatif (α=0.05): ✅ OUI
+   • Interprétation: Différence significative (p=0.0000)
+
+🔬 CHATGPT VS HYBRID CONFIDENCE BASED:
+   • Différence F1: 0.0039
+   • p-value: 0.6367
+   • Significatif (α=0.05): ❌ NON
+   • Interprétation: Différence non significative (p=0.6367)
+
+🔬 CHATGPT VS HYBRID AI ENHANCED:
+   • Différence F1: 0.0000
+   • p-value: 1.0000
+   • Significatif (α=0.05): ❌ NON
+   • Interprétation: Différence non significative (p=1.0000)
+
+🔬 CHATGPT VS HYBRID META LEARNING:
+   • Différence F1: 0.0749
+   • p-value: 0.0000
+   • Significatif (α=0.05): ✅ OUI
+   • Interprétation: Différence significative (p=0.0000)
+
+🔬 CHATGPT VS HYBRID SMART HYBRID:
+   • Différence F1: 0.0701
+   • p-value: 0.0000
+   • Significatif (α=0.05): ✅ OUI
+   • Interprétation: Différence significative (p=0.0000)
+
+🔬 CHATGPT VS HYBRID MULTI LEXICON FUSION:
+   • Différence F1: 0.0130
+   • p-value: 0.1378
+   • Significatif (α=0.05): ❌ NON
+   • Interprétation: Différence non significative (p=0.1378)
+
+🔬 HYBRID CONFIDENCE BASED VS HYBRID AI ENHANCED:
+   • Différence F1: -0.0039
+   • p-value: 0.6367
+   • Significatif (α=0.05): ❌ NON
+   • Interprétation: Différence non significative (p=0.6367)
+
+🔬 HYBRID CONFIDENCE BASED VS HYBRID META LEARNING:
+   • Différence F1: 0.0710
+   • p-value: 0.0000
+   • Significatif (α=0.05): ✅ OUI
+   • Interprétation: Différence significative (p=0.0000)
+
+🔬 HYBRID CONFIDENCE BASED VS HYBRID SMART HYBRID:
+   • Différence F1: 0.0662
+   • p-value: 0.0000
+   • Significatif (α=0.05): ✅ OUI
+   • Interprétation: Différence significative (p=0.0000)
+
+🔬 HYBRID CONFIDENCE BASED VS HYBRID MULTI LEXICON FUSION:
+   • Différence F1: 0.0091
+   • p-value: 0.3104
+   • Significatif (α=0.05): ❌ NON
+   • Interprétation: Différence non significative (p=0.3104)
+
+🔬 HYBRID AI ENHANCED VS HYBRID META LEARNING:
+   • Différence F1: 0.0749
+   • p-value: 0.0000
+   • Significatif (α=0.05): ✅ OUI
+   • Interprétation: Différence significative (p=0.0000)
+
+🔬 HYBRID AI ENHANCED VS HYBRID SMART HYBRID:
+   • Différence F1: 0.0701
+   • p-value: 0.0000
+   • Significatif (α=0.05): ✅ OUI
+   • Interprétation: Différence significative (p=0.0000)
+
+🔬 HYBRID AI ENHANCED VS HYBRID MULTI LEXICON FUSION:
+   • Différence F1: 0.0130
+   • p-value: 0.1378
+   • Significatif (α=0.05): ❌ NON
+   • Interprétation: Différence non significative (p=0.1378)
+
+🔬 HYBRID META LEARNING VS HYBRID SMART HYBRID:
+   • Différence F1: -0.0048
+   • p-value: 0.7318
+   • Significatif (α=0.05): ❌ NON
+   • Interprétation: Différence non significative (p=0.7318)
+
+🔬 HYBRID META LEARNING VS HYBRID MULTI LEXICON FUSION:
+   • Différence F1: -0.0619
+   • p-value: 0.0000
+   • Significatif (α=0.05): ✅ OUI
+   • Interprétation: Différence significative (p=0.0000)
+
+🔬 HYBRID SMART HYBRID VS HYBRID MULTI LEXICON FUSION:
+   • Différence F1: -0.0571
+   • p-value: 0.0000
+   • Significatif (α=0.05): ✅ OUI
+   • Interprétation: Différence significative (p=0.0000)
+
+ANALYSE COMPARATIVE GLOBALE:
+----------------------------------------
+🏆 Meilleur performeur: chatgpt
+📈 Performance moyenne: 0.912
+📊 Écart-type: 0.057
+📋 Évaluation: EXCELLENTE - Discrimination binaire très forte
+
+CONCLUSIONS ACADÉMIQUES:
+----------------------------------------
+• L'évaluation binaire pure révèle la capacité de discrimination
+  fondamentale des analyseurs sans biais des échantillons neutres
+• Les métriques MCC et AUC fournissent une évaluation robuste
+  de la performance sur tâche déséquilibrée
+• Les tests statistiques valident la significativité des différences
+  observées entre les méthodes
+
+IMPLICATIONS POUR LA RECHERCHE:
+--------------------------------------------------
+• La tâche binaire permet d'isoler la qualité de discrimination
+• Les seuils de confiance révèlent le trade-off couverture/précision
+• Les résultats binaires complètent l'analyse tripartite
+  pour une évaluation méthodologique complète
+
+====================================================================================================
+FIN DU RAPPORT D'ÉVALUATION BINAIRE
+====================================================================================================

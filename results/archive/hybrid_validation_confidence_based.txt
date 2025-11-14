@@ -1,0 +1,24 @@
+================================================================================
+VALIDATION ACADÉMIQUE - CONFIDENCE_BASED
+================================================================================
+🎯 Verdict: CONCERNING
+🤖 Hybridation intelligente: NON
+📊 Score d'intelligence: 0.40/1.0
+
+📊 RÉPARTITION DES DÉCISIONS:
+--------------------------------------------------
+  ChatGPT Direct      : 100.0% (969) ██████████████████████████████████████████████████ [Acc: 0.83]
+
+✅ FORCES IDENTIFIÉES:
+  • Sélection contextuelle intelligente (0.94)
+  • Bonnes performances par méthode (avg: 0.83)
+
+⚠️ POINTS D'ATTENTION:
+  • Domination excessive de ChatGPT Direct: 100.0%
+  • Très faible diversité: 1 méthode dominante
+
+🎓 CONCLUSION ACADÉMIQUE:
+--------------------------------------------------
+⚠️ Hybridation PRÉOCCUPANTE - Ajustements recommandés
+🔧 Optimisations nécessaires pour validation académique optimale
+================================================================================

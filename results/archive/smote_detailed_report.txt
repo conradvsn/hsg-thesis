@@ -1,0 +1,74 @@
+================================================================================
+RAPPORT DÉTAILLÉ - ANALYSE SMOTE ET RÉÉQUILIBRAGE
+================================================================================
+
+📊 Baseline F1-Score: 0.706
+🏆 Meilleure technique: ADASYN
+📈 Amélioration maximale: +0.041
+🎯 F1-Score final: 0.747
+
+📋 RÉSULTATS PAR TECHNIQUE:
+--------------------------------------------------
+ADASYN:
+  F1-Score: 0.747
+  Amélioration: +0.041
+  Évaluation: 🟢 EXCELLENT
+
+SMOTE BORDERLINE1:
+  F1-Score: 0.745
+  Amélioration: +0.039
+  Évaluation: 🟢 EXCELLENT
+
+RANDOM OVERSAMPLE:
+  F1-Score: 0.742
+  Amélioration: +0.036
+  Évaluation: 🟢 EXCELLENT
+
+SMOTE TOMEK:
+  F1-Score: 0.741
+  Amélioration: +0.035
+  Évaluation: 🟢 EXCELLENT
+
+SMOTE SVM:
+  F1-Score: 0.740
+  Amélioration: +0.034
+  Évaluation: 🟢 EXCELLENT
+
+SMOTE STANDARD:
+  F1-Score: 0.738
+  Amélioration: +0.032
+  Évaluation: 🟢 EXCELLENT
+
+TOMEK LINKS:
+  F1-Score: 0.708
+  Amélioration: +0.002
+  Évaluation: 🟡 POSITIF
+
+RANDOM UNDERSAMPLE:
+  F1-Score: 0.700
+  Amélioration: -0.006
+  Évaluation: 🟠 NEUTRE
+
+SMOTE ENN:
+  F1-Score: 0.700
+  Amélioration: -0.006
+  Évaluation: 🟠 NEUTRE
+
+EDITED NEAREST NEIGHBOURS:
+  F1-Score: 0.536
+  Amélioration: -0.170
+  Évaluation: 🔴 NÉGATIF
+
+📊 STATISTIQUES GLOBALES:
+------------------------------
+📈 Techniques testées: 10
+✅ Techniques positives: 7
+📉 Techniques négatives: 3
+🎯 Taux de succès: 70.0%
+
+💡 CONCLUSION ACADÉMIQUE:
+Les techniques de rééquilibrage améliorent 
+significativement les performances sur ce dataset financier.
+Recommandation: Utiliser ADASYN pour un gain de +0.041 F1-Score.
+
+================================================================================

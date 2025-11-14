@@ -1,0 +1,24 @@
+====================================================================================================
+COMPARAISON DES STRATÉGIES HYBRIDES - VALIDATION ACADÉMIQUE
+====================================================================================================
+
+🏆 CLASSEMENT PAR INTELLIGENCE HYBRIDE:
+----------------------------------------------------------------------
+Rang Stratégie            Score    Validité     Max Usage  Intelligent
+----------------------------------------------------------------------
+1    confidence_based     0.80     EXCELLENT    62.7      % ✅         
+2    smart_hybrid         0.80     EXCELLENT    46.6      % ✅         
+3    ai_enhanced          -0.20    PROBLEMATIC  100.0     % ❌         
+4    meta_learning        -0.20    PROBLEMATIC  100.0     % ❌         
+5    multi_lexicon_fusion -0.20    PROBLEMATIC  100.0     % ❌         
+
+💡 RECOMMANDATIONS FINALES:
+--------------------------------------------------
+🥇 Meilleure stratégie: confidence_based
+✅ Stratégies intelligentes: 2/5
+
+🎓 POUR VOTRE THÈSE:
+• Utilisez 'confidence_based' comme méthode principale
+• Mentionnez 2 stratégies validées académiquement
+• Soulignez la diversité méthodologique et l'adaptabilité contextuelle
+====================================================================================================

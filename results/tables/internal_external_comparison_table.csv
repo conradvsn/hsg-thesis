@@ -1,0 +1,10 @@
+Strategy,Internal Accuracy,Internal F1,External Accuracy,External F1,External Confidence,Accuracy Δ,F1 Δ
+ChatGPT,0.835,0.828,0.771,0.766,0.825,-0.064,-0.062
+Loughran-McDonald,0.595,0.491,0.548,0.468,0.014,-0.047,-0.023
+Harvard IV-4,0.551,0.48,0.508,0.443,0.022,-0.043,-0.037
+FinBERT,0.882,0.884,0.793,0.795,0.879,-0.089,-0.089
+AI-Enhanced,0.835,0.828,0.765,0.76,0.828,-0.07,-0.068
+Confidence-Based,0.831,0.824,0.765,0.761,0.813,-0.066,-0.063
+Meta-Learning,0.679,0.686,0.671,0.674,0.261,-0.008,-0.012
+Smart Hybrid,0.682,0.687,0.677,0.68,0.471,-0.005,-0.007
+Multi-Lexicon Fusion,0.821,0.814,0.753,0.75,0.83,-0.068,-0.064

@@ -1,0 +1,8 @@
+{
+  "Total_Samples": 969,
+  "LM_Accuracy": 0.6099071207430341,
+  "Harvard_Accuracy": 0.543859649122807,
+  "ChatGPT_Accuracy": 0.8348813209494325,
+  "Full_Consensus_Rate": 0.5552115583075335,
+  "Divergent_Rate": 0.02063983488132095
+}

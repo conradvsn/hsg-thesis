@@ -1,0 +1,74 @@
+====================================================================================================
+RAPPORT COMPLET - TOUTES LES ÉVALUATIONS DE LA THÈSE
+====================================================================================================
+
+🕐 Généré le: 2025-10-14 21:32:51
+📊 Dataset: 4845 échantillons
+📈 Distribution: {'neutral': 2878, 'positive': 1363, 'negative': 604}
+
+🎯 RÉSUMÉ EXÉCUTIF:
+--------------------------------------------------
+🏆 external_performance: F1=0.795
+🏆 generalization: BONNE - Performance maintenue sur données externes
+🏆 efficiency: Score 1.626 (multi_lexicon_fusion)
+🏆 best_smote_technique: ADASYN
+🏆 smote_improvement: +0.041 F1
+🏆 smote_final_f1: 0.747
+🏆 binary_best_performer: chatgpt
+🏆 binary_mean_f1: 0.912
+🏆 binary_assessment: EXCELLENTE - Discrimination binaire très forte
+🏆 cost_optimization: Jusqu'à 70% moins cher que ChatGPT seul
+
+📋 DÉTAIL DES ÉVALUATIONS:
+==================================================
+
+1️⃣ ANALYSES DE BASE:
+------------------------------
+📊 LOUGHRAN-MCDONALD:
+   Accuracy: 0.610 | F1: 0.541 | Precision: 0.602 | Recall: 0.610
+📊 HARVARD-IV4:
+   Accuracy: 0.544 | F1: 0.479 | Precision: 0.464 | Recall: 0.544
+📊 LM-PYSENTIMENT:
+   Accuracy: 0.590 | F1: 0.489 | Precision: 0.516 | Recall: 0.590
+📊 CHATGPT:
+   Accuracy: 0.835 | F1: 0.828 | Precision: 0.843 | Recall: 0.835
+
+🔀 MÉTHODES HYBRIDES:
+
+💡 ANALYSE D'UTILISATION CHATGPT vs LEXIQUES (TRIPARTITE):
+------------------------------------------------------------
+
+1️⃣.5 ÉVALUATION BINAIRE ACADÉMIQUE (POSITIVE vs NEGATIVE):
+------------------------------
+   LOUGHRAN-MCDONALD: F1=0.842, MCC=0.302
+   HARVARD-IV4: F1=0.813, MCC=0.087
+   CHATGPT 🏆: F1=0.968, MCC=0.851
+   HYBRID-CONFIDENCE-BASED: F1=0.964, MCC=0.834
+   HYBRID-AI-ENHANCED: F1=0.968, MCC=0.851
+   HYBRID-META-LEARNING: F1=0.893, MCC=0.566
+   HYBRID-SMART-HYBRID: F1=0.898, MCC=0.619
+   HYBRID-MULTI-LEXICON-FUSION: F1=0.955, MCC=0.800
+🏆 Meilleur performeur binaire: chatgpt
+📈 Évaluation tâche binaire: EXCELLENTE - Discrimination binaire très forte
+
+🔄 COMPARAISON TRIPARTITE vs BINAIRE:
+   • Tripartite (complexe): Positive/Negative/Neutral - Performance réaliste
+   • Binaire (simplifié): Positive/Negative seulement - Performance optimiste
+   • Usage ChatGPT: Identique entre les deux évaluations
+   • F1 Binaire > F1 Tripartite (normal - tâche plus facile)
+
+2️⃣ VALIDATION EXTERNE:
+------------------------------
+🏆 Meilleure stratégie externe: individual_finbert
+📈 F1-Score externe: 0.795
+🔍 Généralisation: BONNE - Performance maintenue sur données externes
+
+3️⃣ ÉVALUATIONS AVANCÉES ORIGINALES:
+------------------------------
+🔍 Analyse prédictions: 100/100 explications générées (5 analyseurs)
+🛡️ Robustesse: Données non disponibles
+⚡ Meilleure efficacité: multi_lexicon_fusion (Score: 1.626)
+
+4️⃣ NOUVELLES EXTENSIONS AVANCÉES:
+------------------------------
+⚖️ Meilleure technique SMOTE: ADASYN (+0.041 F1)
